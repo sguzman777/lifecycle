@@ -74,6 +74,11 @@ h1 {
   margin: 0 auto;
 }
 
+/* Reduces empty space below ONLY the J. Marion Sims Monument */
+.diagram:has(img[src="image/sims.jpeg"]) {
+  margin-bottom: -90px;
+}
+
 /* Position and visibility of connecting arrows */
 .arrows {
   position: absolute;
