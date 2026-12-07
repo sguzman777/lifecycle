@@ -132,6 +132,202 @@ const phases = [
 
 /* Stores the information for each monument */
 const monuments = {
+  // Gay Liberation Monument
+  "gay-liberation": {
+    image: "image/gay-liberation.png",
+    phases: [
+      [
+        "proposed",
+        "Proposed",
+
+        `Date proposed: 1979.
+
+    Proposed by: Bruce Voeller and Peter Putnam.
+
+    Bruce Voeller: An LGBTQ+ rights activist and co-founder of the National Gay Task Force, who proposed establishing a permanent monument dedicated to the gay and lesbian rights movement.
+
+    Peter Putnam: A philanthropist and trustee of the Mildred Andrews Fund who helped commission the sculpture after being approached by Voeller.
+
+    Why was it proposed?
+
+    The monument was proposed to commemorate the gay and lesbian rights movement, coinciding with the tenth anniversary of the Stonewall uprising.`
+      ],
+      [
+        "funded",
+        "Funded",
+
+        `Who funded the monument?
+
+        • Primary funder: The Mildred Andrews Fund, through philanthropist and trustee Peter Putnam.
+
+        • Funding type: Private philanthropic funding.
+
+        • Commission amount: $60,000.
+
+        • Recipient: Sculptor George Segal.
+
+        • Ownership: Donated to the City of New York.
+
+        What were the funding requirements?
+
+        • Representation: The foundation required the sculpture to communicate affection between same-sex couples and provide equal representation of men and women.
+
+        • Financial distinction: The $60,000 commission amount should not be confused with the total cost of installation and subsequent maintenance.`
+      ],
+      [
+        "created",
+        "Created",
+        `Artist/sculptor: George Segal.
+
+        Date created: 1980.
+
+        Date officially dedicated: June 23, 1992.
+
+        Why was it created?
+
+        • Commemoration: To commemorate the Stonewall uprising and recognize the struggle for gay and lesbian civil rights.
+
+        • Artistic intention: Rather than depicting the uprising itself, Segal represented the freedom of same-sex couples to express affection openly in public without fear of discrimination.
+
+        Why was its installation delayed?
+
+        • Installation delay: The sculpture was completed twelve years before its permanent installation in New York because of public opposition and renovations to Christopher Park.`
+      ],
+      [
+        "celebrated",
+        "Celebrated",
+        `Who celebrated and supported the monument?
+
+        • Bruce Voeller: Advocated for permanent recognition of gay and lesbian history.
+
+        • National Gay Task Force: Supported public recognition of the gay liberation movement.
+
+        • Peter Putnam and the Mildred Andrews Fund: Commissioned and financially supported the artwork.
+
+        • George Segal: Used public art to communicate empathy and acceptance.
+
+        • Mayor David Dinkins: Participated in the official unveiling in 1992.
+
+        • Parks Commissioner Betsy Gotbaum: Helped officially dedicate the monument.
+
+        • LGBTQ+ community members: Recognized its significance in making same-sex relationships visible in public spaces.
+
+        Why was it celebrated?
+
+        • Public remembrance: The monument became a significant site of remembrance and a destination for visitors interested in LGBTQ+ history.
+
+        • Community perspectives: However, support for the monument has never been universal within the LGBTQ+ community.`
+      ],
+      [
+        "contested",
+        "Contested",
+         `The monument experienced two distinct forms of opposition: opposition to the public representation of homosexuality and criticism of how LGBTQ+ history was represented.
+
+        Who contested the monument?
+
+        • Some Greenwich Village residents: Objected to the proposed installation in their neighborhood.
+
+        • Opponents of LGBTQ+ visibility: Resisted the public recognition of same-sex relationships.
+
+        • Black and transgender activists: Criticized the lack of representation of transgender people and people of color.
+
+        • Queer activists and scholars: Questioned its conventional portrayal of same-sex relationships and exclusion of more radical aspects of Stonewall's history.
+
+        • Miss Major Griffin-Gracy: Criticized the lack of Black representation in the monument commemorating Stonewall.
+
+        How did the opposition evolve?
+
+        • Initial opposition: Although the monument received the necessary approvals by 1982, public opposition contributed to its delayed installation.
+
+        • Later criticism: Focused more heavily on racial representation, gender identity, and the historical accuracy of public commemoration.
+
+        Scholarly interpretation: Margo Hobbs Thompson's article, "Clones for a Queer Nation: George Segal's Gay Liberation and Temporality," examines how changing social and political circumstances influence the interpretation of the monument.`
+      ],
+      [
+        "renamed",
+        "Renamed",
+        `Was it renamed: No.
+
+        The sculpture retains its original title, Gay Liberation.
+
+        In 2016, Christopher Park became part of the Stonewall National Monument. This designation changed the institutional and historical context surrounding the sculpture but did not rename the artwork itself.`
+      ],
+      [
+        "removed",
+        "Removed",
+        `Was it removed: No.
+
+        However, the sculpture experienced temporary relocation before its official installation in New York.
+
+        Timeline of relocation and installation:
+
+        1980 — Completed: The sculpture was created for Christopher Park, but its installation was delayed.
+
+        1986 — Temporarily installed in Wisconsin: The New York casting was displayed in Orton Park in Madison, Wisconsin.
+
+        1991 — Returned to New York: The sculpture returned after approximately five years in Madison.
+
+        1992 — Permanently installed: Officially dedicated in Christopher Park.
+
+        2016 — National recognition: Became part of the Stonewall National Monument.
+
+        Important distinction: The sculpture's temporary relocation occurred before its permanent installation and should not be considered removal from its intended commemorative site.`
+      ],
+      [
+        "destroyed",
+        "Destroyed",
+          `Was it destroyed: No. However, it has been vandalized and temporarily altered.
+
+        Timeline of vandalism and artistic intervention:
+
+        1984: The second casting at Stanford University was attacked with a hammer and later repaired.
+
+        1986–1991: The New York casting experienced vandalism during its temporary exhibition in Madison, Wisconsin.
+
+        2015: Anonymous activists painted two of the figures brown and added wigs and clothing to draw attention to the underrepresentation of Black and Latina transgender women in Stonewall's commemoration.
+
+        What happened to the monument?
+
+        The New York sculpture remains intact. The 2015 intervention is particularly significant because its purpose was to challenge the monument's historical narrative rather than oppose LGBTQ+ commemoration.`
+      ],
+      [
+        "reinterpreted",
+        "Reinterpreted",
+        `Was it reinterpreted: Yes. Its meaning has evolved alongside changing understandings of LGBTQ+ history and representation.
+
+        How has its meaning changed over time?
+
+        1979–1980: A statement advocating for acceptance, equality, and the public visibility of same-sex relationships.
+
+        1992: Acquired additional significance as a space of remembrance during the AIDS epidemic.
+
+        2015: Became a focus of criticism concerning racial exclusion and transgender representation.
+
+        2016: Received national historical recognition as part of the Stonewall National Monument.
+
+        2021: The installation of A Love Letter to Marsha nearby offered an alternative, community-led approach to commemorating LGBTQ+ history.
+
+        How has its public perception shifted?
+
+        The monument has shifted from being considered controversial for representing homosexuality to being questioned for representing too narrow a portion of the LGBTQ+ community.
+
+        This demonstrates how a monument intended to recognize a historically marginalized community can itself become contested for overlooking other marginalized identities.`
+      ],
+      [
+        "forgotten",
+        "Forgotten",
+        `Was it forgotten: No.
+
+        The sculpture remains a prominent feature of Christopher Park and the Stonewall National Monument. It continues to serve as a site of remembrance, education, activism, and public engagement.
+
+        However, scholars and activists have questioned whether the monument contributes to the historical neglect of Black and transgender participants in the Stonewall uprising.
+
+        Important distinction: There is a difference between a monument being forgotten and a monument contributing to the forgetting of certain histories.`
+       ]
+    ]
+  },
+
+  // j.simms Monument
   sims: {
     image: "image/sims.jpeg",
     phases: phases
@@ -415,16 +611,16 @@ const monuments = {
       ]
     ]
   },
+
   // Marsha Monument
   marsha: {
     image: "image/Marsha.jpeg",
-    phases:
+    phases: [
       [
-        [
-          "proposed",
-          "Proposed",
+        "proposed",
+        "Proposed",
 
-          `When was it first proposed?
+        `When was it first proposed?
 
         • 1980s: Activist Randy Wicker circulated petitions calling for a memorial honoring Marsha P. Johnson in the West Village.
 
@@ -437,13 +633,13 @@ const monuments = {
         Why was it proposed?
 
         • To honor Marsha P. Johnson's legacy and recognize transgender activism and LGBTQ+ history in New York City's public spaces.`
-        ],
+      ],
 
-        [
-          "funded",
-          "Funded",
+      [
+        "funded",
+        "Funded",
 
-          `Who funded the monument?
+        `Who funded the monument?
 
         • Primary funding: Sculptor Jesse Pallotta reported using $6,000 of his own money to create the bust.
 
@@ -454,12 +650,12 @@ const monuments = {
         • City involvement: NYC Parks did not initially authorize or commission the installation.
 
         • Fundraising method: The available reporting does not establish a formal public fundraising campaign for this sculpture.`
-        ],
-        [
-          "created",
-          "Created",
+      ],
+      [
+        "created",
+        "Created",
 
-          `When was it created?
+        `When was it created?
 
         • Date created: 2021.
 
@@ -478,12 +674,12 @@ const monuments = {
         • Transgender representation: To address the lack of public monuments recognizing transgender people, particularly Black transgender women.
 
         • Community response: The installation expressed frustration with delays in NYC's promised official monument project.`
-        ],
-        [
-          "celebrated",
-          "Celebrated",
+      ],
+      [
+        "celebrated",
+        "Celebrated",
 
-          `Who celebrated and supported the monument?
+        `Who celebrated and supported the monument?
 
         • Transgender activists and LGBTQ+ community: Supported the community-led installation as a way to honor Marsha P. Johnson's legacy.
 
@@ -502,12 +698,12 @@ const monuments = {
         • Transgender visibility: The sculpture represented the importance of recognizing transgender history in public spaces.
 
         • Community recognition: It celebrated Johnson's legacy while highlighting the need for more inclusive public memorials.`
-        ],
-        [
-          "contested",
-          "Contested",
+      ],
+      [
+        "contested",
+        "Contested",
 
-          `Was the monument contested?
+        `Was the monument contested?
 
         • Direct opposition: No well-documented organized opposition specifically targeting A Love Letter to Marsha has been identified.
 
@@ -522,7 +718,7 @@ const monuments = {
         • Gay Liberation sculpture: Some community members criticized George Segal's existing monument for not adequately representing transgender people of color central to Stonewall's history.
 
         • Institutional decision-making: The project raised questions about who has the authority to decide which histories are commemorated in public spaces.`
-        ],
+      ],
       [
         "renamed",
         "Renamed",
@@ -537,7 +733,7 @@ const monuments = {
 
       ],
       [
-       "removed",
+        "removed",
         "Removed",
 
         `Was the monument removed: Yes.
@@ -616,6 +812,17 @@ const monuments = {
 
 /* Stores the research sources for each monument */
 const monumentSources = {
+  "gay-liberation": [
+    {
+      title: "Gay Liberation Monument — Source 1",
+      url: "PASTE-GAY-LIBERATION-SOURCE-URL-HERE"
+    },
+    {
+      title: "Gay Liberation Monument — Source 2",
+      url: "PASTE-GAY-LIBERATION-SOURCE-URL-HERE"
+    }
+  ],
+
   sims: [
     {
       title: "J. Marion Sims Monument — Source 1",
