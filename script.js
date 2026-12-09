@@ -1,4 +1,4 @@
-/* Stores the historical information for all 10 phases */
+/* Stores the historical inforation for all 10 phases */
 const phases = [
 
   // simons Monument
@@ -134,7 +134,7 @@ const phases = [
 const monuments = {
   // Gay Liberation Monument
   "gay-liberation": {
-    image: "image/gay-liberation.png",
+    image: "image/gay-liberation.jpeg",
     phases: [
       [
         "proposed",
@@ -221,7 +221,7 @@ const monuments = {
       [
         "contested",
         "Contested",
-         `The monument experienced two distinct forms of opposition: opposition to the public representation of homosexuality and criticism of how LGBTQ+ history was represented.
+        `The monument experienced two distinct forms of opposition: opposition to the public representation of homosexuality and criticism of how LGBTQ+ history was represented.
 
         Who contested the monument?
 
@@ -276,7 +276,7 @@ const monuments = {
       [
         "destroyed",
         "Destroyed",
-          `Was it destroyed: No. However, it has been vandalized and temporarily altered.
+        `Was it destroyed: No. However, it has been vandalized and temporarily altered.
 
         Timeline of vandalism and artistic intervention:
 
@@ -323,7 +323,7 @@ const monuments = {
         However, scholars and activists have questioned whether the monument contributes to the historical neglect of Black and transgender participants in the Stonewall uprising.
 
         Important distinction: There is a difference between a monument being forgotten and a monument contributing to the forgetting of certain histories.`
-       ]
+      ]
     ]
   },
 
@@ -807,8 +807,822 @@ const monuments = {
         • Preservation of memory: Its relocation represents a change in public visibility rather than evidence that Marsha P. Johnson's legacy or the sculpture was forgotten.`
       ]
     ]
+  },
+
+  // AIDS Memorial Monument
+  "aids-memorial": {
+    image: "image/aids-memorial.jpeg",
+    phases: [
+      [
+        "proposed",
+        "Proposed",
+
+        `Date proposed: 2011.
+
+        Proposed by: Christopher Tepper and Paul Kelterborn.
+
+        The two urban planners launched a grassroots advocacy campaign following the closure of St. Vincent's Hospital in 2010.
+
+        Why was it proposed?
+
+        They recognized that despite the devastating impact of AIDS on New York City, there was no large, highly visible public memorial adequately acknowledging the scale of the epidemic.
+
+        Their campaign brought together community members, AIDS activists, preservationists, architects, and government officials to establish a permanent memorial.`
+      ],
+      [
+        "funded",
+        "Funded",
+
+        `Funding type: A combination of public funding, private donations, and grassroots fundraising.
+
+        Who funded the monument?
+
+        • New York City and State: Approximately $4 million combined.
+
+        • Manhattan Borough President Scott Stringer: $1 million pledged in 2013, included in the public funding total.
+
+        • Arcus Foundation: $250,000.
+
+        • Broadway Cares/Equity Fights AIDS: $105,000.
+
+        • Rudin family: Park development and construction management.
+
+        • Other private donors and artists: Donations, benefit events, and fundraising through artwork.
+
+        The memorial's funding model demonstrates how grassroots initiatives can gain institutional and financial support to become permanent public monuments.`
+      ],
+      [
+        "created",
+        "Created",
+
+        `Date created: 2016.
+
+        Date officially dedicated: December 1, 2016.
+
+        Studio a+i — Architectural design: An 18-foot triangular steel canopy shelters a granite fountain and seating area.
+
+        Jenny Holzer — Text installation: Selected and arranged passages from Walt Whitman's Song of Myself (1855), engraved into the granite pavement.
+
+        Design competition: Nearly 500 proposals were submitted during the international design competition launched in 2011, with Studio a+i selected in 2012.
+
+        Why was it created?
+
+        • Commemorate New Yorkers who died of AIDS-related illnesses.
+
+        • Recognize the contributions of activists, caregivers, and medical professionals.
+
+        • Preserve the history associated with St. Vincent's Hospital.
+
+        • Educate future generations about the epidemic.
+
+        • Encourage continued HIV/AIDS advocacy.`
+      ],
+      [
+        "celebrated",
+        "Celebrated",
+
+        `Who celebrated and supported the monument?
+
+        • Christopher Tepper and Paul Kelterborn: Initiated the memorial campaign.
+
+        • AIDS survivors and affected families: Supported a permanent space for mourning and remembrance.
+
+        • ACT UP: Uses the memorial as a platform for continued activism.
+
+        • Housing Works: Supports HIV/AIDS advocacy and community programming.
+
+        • End AIDS NY 2020 Coalition: Co-hosted the official dedication.
+
+        • Mayor Bill de Blasio: Participated in the 2016 dedication.
+
+        • Corey Johnson: Supported public recognition and HIV/AIDS advocacy.
+
+        • Billy Porter: Hosted the public dedication ceremony.
+
+        • NYC AIDS Memorial Board of Directors: Oversees fundraising, preservation, and programming.
+
+        Public celebration: More than 1,000 people attended the official dedication on World AIDS Day, December 1, 2016, including community members, activists, artists, and government officials.`
+      ],
+      [
+        "contested",
+        "Contested",
+
+        `The memorial has experienced criticism concerning its design, physical footprint, historical representation, and relationship to urban redevelopment. However, the research does not establish a widespread movement demanding its removal.
+
+        Who contested the monument?
+
+        • Manhattan Community Board 2: Supported an AIDS memorial but requested further community consultation and consideration of the hospital's broader history.
+
+        • Property developers and project organizers: Negotiations over the available space resulted in revisions to the original design.
+
+        • Critics of urban redevelopment: Questioned the relationship between preserving AIDS history and replacing St. Vincent's Hospital with luxury housing.
+
+        • Art and memorial critics: Questioned whether the design adequately communicates the political struggles associated with the epidemic.
+
+        • Scholars studying AIDS memorials: Challenged the description of the memorial as NYC's first, given the existence of earlier commemorative sites.
+
+        Scholarly interpretation: The photo essay "AIDS Memorials from Obituaries to Artworks" challenges the promotion of the St. Vincent's Triangle memorial as the city's first AIDS memorial, drawing attention to an earlier memorial established in Hudson River Park in 2008.
+
+        Important distinction: The creation of a new, highly visible monument can overshadow older, less visible forms of public remembrance.`
+      ],
+      [
+        "renamed",
+        "Renamed",
+
+        `Was it renamed: No.
+
+        The monument continues to be known as the New York City AIDS Memorial.
+
+        However, the surrounding park was officially designated the New York City AIDS Memorial Park at St. Vincent's Triangle.
+
+        This represents the formal dedication of the surrounding public space, rather than the renaming of the monument itself.`
+      ],
+      [
+        "removed",
+        "Removed",
+
+        `Was it removed: No.
+
+        The memorial remains at its original location at St. Vincent's Triangle.
+
+        In 2017, ownership of the park and memorial was transferred to the New York City Department of Parks and Recreation. This was a change in institutional stewardship, not a physical relocation.`
+      ],
+      [
+        "destroyed",
+        "Destroyed",
+
+        `Was it destroyed: No.
+
+        The memorial remains intact and continues to be maintained through a public-private partnership.
+
+        However, the former St. Vincent's Hospital closed in 2010, and its site underwent redevelopment.
+
+        Important distinction: The memorial was created partly to preserve the historical memory associated with a place that no longer exists in its original form.`
+      ],
+      [
+        "reinterpreted",
+        "Reinterpreted",
+
+        `Was it reinterpreted: Yes. The memorial has expanded its function from a permanent place of mourning into an active space for education, artistic expression, and contemporary advocacy.
+
+        How has its meaning evolved?
+
+        2016 — Commemoration: Established a permanent public space recognizing lives lost during the epidemic.
+
+        2018 — #LightTheFight: Jenny Holzer extended the memorial's message beyond its physical location through mobile text-based artworks.
+
+        2020 — Community remembrance: Became a gathering place to commemorate the life and legacy of AIDS activist Larry Kramer.
+
+        2022 — Songs for a Memorial: Artist Steven Evans explored the relationship between music, collective memory, celebration, and loss through a temporary light installation.
+
+        Ongoing — Activism: Organizations continue to use the memorial to advocate for healthcare access, medication, and LGBTQ+ equality.
+
+        A living memorial: Rather than undergoing a complete change in meaning, the memorial has continued to expand its original purpose, connecting historical remembrance with present-day social issues.`
+      ],
+      [
+        "forgotten",
+        "Forgotten",
+
+        `Was it forgotten: No.
+
+        There is evidence of continued public engagement through vigils, educational programming, exhibitions, artistic commissions, and political advocacy.
+
+        The memorial actively encourages intergenerational dialogue, particularly among younger people who did not experience the early years of the epidemic firsthand.
+
+        Its creation can itself be understood as an intervention against collective forgetting.`
+      ],
+    ]
+  },
+
+
+  // King George III Monument
+  "king-george": {
+    image: "image/king-george.jpeg",
+    phases: [
+      [
+        "proposed",
+        "Proposed",
+
+        `Date proposed: June 1766.
+
+        Proposed by: The New York Colonial Assembly.
+
+        Why was it proposed?
+
+        The New York Assembly commissioned an equestrian statue of King George III following the repeal of the Stamp Act of 1765, which had imposed taxes on printed materials throughout the American colonies.
+
+        The Assembly also commissioned a statue of William Pitt the Elder, a British politician who supported repealing the legislation.
+
+        Both monuments were intended to express gratitude toward British leadership and reinforce the relationship between the American colonies and Britain.`
+      ],
+      [
+        "funded",
+        "Funded",
+
+        `Funded by: The New York Colonial Assembly.
+
+        Funding type: Colonial government funding.
+
+        Commissioned artist: Joseph Wilton, a London-based sculptor.
+
+        Additional expenses: Marble pedestal, transportation, installation, and protective iron fencing.
+
+        Exact cost: Not yet verified through the available sources.
+
+        Unlike monuments financed through private donations or grassroots fundraising, this monument was commissioned by a governing institution.
+
+        The Assembly subsequently invested additional resources in protecting the sculpture as opposition to British rule increased.`
+      ],
+      [
+        "created",
+        "Created",
+
+        `Date commissioned: June 1766.
+
+        Date completed: 1770.
+
+        Date installed: August 1770.
+
+        Sculptor: Joseph Wilton.
+
+        Sculptural design: Wilton depicted King George III in the tradition of Roman imperial equestrian sculpture. The equestrian format drew inspiration from classical representations of Roman emperors, associating the king with imperial authority and leadership.
+
+        Why was it created?
+
+        • Express gratitude for the repeal of the Stamp Act.
+
+        • Demonstrate colonial loyalty to the British monarchy.
+
+        • Celebrate King George III as a benevolent ruler.
+
+        • Reinforce Britain's political authority in the colonies.
+
+        • Establish a visible representation of imperial power within New York City.
+
+        Image clarification: The illustration is a later historical reconstruction, not a contemporary depiction of the original statue.
+
+        Date clarification: Historical sources do not consistently identify the precise installation date. August 1770 is recorded until the exact date can be confirmed through primary documentation.`
+      ],
+      [
+        "celebrated",
+        "Celebrated",
+
+        `Who celebrated and supported the monument?
+
+        • New York Colonial Assembly: Commissioned the statue to express gratitude and loyalty.
+
+        • British colonial officials: Recognized the monument as a representation of royal authority.
+
+        • British loyalists: Supported continued allegiance to the Crown.
+
+        • Colonial residents who welcomed the repeal of the Stamp Act: Associated the monument with political concessions from Britain.
+
+        • British military personnel: Recognized the symbolic presence of the monarchy near Fort George.
+
+        Public celebration: The monument's installation was accompanied by public celebrations and ceremonial activities.
+
+        However, its reception changed considerably as colonial relations with Britain deteriorated.`
+      ],
+      [
+         "contested",
+        "Contested",
+        `Who contested the monument?
+
+        • Sons of Liberty: Opposed British taxation and imperial authority.
+
+        • American Patriots: Supported colonial independence.
+
+        • Continental soldiers: Viewed the monarchy as an opposing political authority.
+
+        • Anti-monarchist colonists: Rejected the king's continued authority over the American colonies.
+
+        Why was it contested?
+
+        The statue became increasingly contested as colonists began to associate King George III with political oppression rather than benevolent leadership.
+
+        1773: Concerns about damage prompted the Colonial Assembly to pass legislation protecting public statues.
+
+        1775: Ceremonies honoring the monarchy were reportedly met with public hostility.
+
+        Differing perspectives: Not every colonist supported the statue's destruction. British loyalists opposed revolutionary resistance, and George Washington discouraged soldiers from independently carrying out similar acts.
+
+        Historical uncertainty: The exact identities of every participant responsible for the statue's eventual destruction remain uncertain.`
+      ],
+      [
+        "renamed",
+        "Renamed",
+
+        `Was it renamed: No.
+
+        There is no documented formal renaming of the statue.
+
+        Historical institutions continue to identify it as the Equestrian Statue of King George III or the Statue of King George III.
+
+        Although its symbolic meaning changed dramatically, its historical title remained associated with the British monarch.`
+      ],
+      [
+        "removed",
+        "Removed",
+
+        `Was it removed: Yes.
+
+        Date removed: July 9, 1776.
+
+        Removed by: American revolutionaries.
+
+        The statue was forcibly removed following a public reading of the Declaration of Independence in New York City.
+
+        Its removal represented a symbolic rejection of British sovereignty and an assertion of American independence.
+
+        It was not removed through a formal governmental relocation or deaccessioning process. Its destruction was an act of revolutionary iconoclasm.
+
+        Iconoclasm: The deliberate destruction of images or objects associated with political, religious, or cultural authority.`
+      ],
+      [
+        "destroyed",
+        "Destroyed",
+
+        `Was it destroyed: Yes, although several original fragments survive.
+
+        Much of the statue's lead was repurposed to support the American Revolutionary War.
+
+        Surviving sculptural fragments: Portions of the original statue, including a fragment of the horse's tail, are preserved in the collection of The New York Historical.
+
+        The original marble pedestal remained at Bowling Green until 1818. The complete statue was never restored to its original location.
+
+        Classification: Destroyed, with surviving fragments preserved in museum collections, rather than completely lost.`
+      ],
+      [
+        "reinterpreted",
+        "Reinterpreted",
+
+        `Was it reinterpreted: Yes.
+
+        The monument transformed from a symbol of British sovereignty into a symbol of American independence, revolutionary resistance, and the politics of public memory.
+
+        1770 — Royal authority:
+        Represented colonial gratitude, loyalty, and Britain's political power.
+
+        1776 — Revolutionary resistance:
+        Its destruction became associated with rejecting British rule and establishing American independence.
+
+        1909–1976 — Patriotic commemoration:
+        Historical reenactments, parades, and reproductions celebrated the destruction of the monument as part of America's founding history.
+
+        2022 — Contemporary monument debates:
+        The exhibition Monuments: Commemoration and Controversy reconsidered the statue in relation to contemporary questions of representation, historical authority, and monument removal.
+
+        The monument's reinterpretation is particularly interesting because the original object no longer exists in its entirety. Its meaning continues to evolve through paintings, historical reenactments, surviving fragments, museum exhibitions, and digital reproductions.`
+      ],
+      [
+        "forgotten",
+        "Forgotten",
+
+        `Was it forgotten: No.
+
+        Although the statue was destroyed in 1776, it was not forgotten. Instead, its destruction became a significant event in American Revolutionary history, transforming the monument from a symbol of British royal authority into a symbol of American independence and resistance.
+
+        The monument continues to be remembered through:
+
+        • Surviving fragments preserved in museum collections.
+        • Historical paintings and illustrations depicting its destruction.
+        • Historical reenactments and commemorative celebrations.
+        • Scholarly research and academic publications.
+        • Museum exhibitions exploring the removal of controversial monuments.
+
+        Evidence of continued remembrance:
+
+        1852–1853: Johannes Adam Simon Oertel painted Pulling Down the Statue of King George III, New York City.
+
+        1909: The Hudson-Fulton Celebration featured a parade float recreating the statue's destruction.
+
+        2017: The Museum of the American Revolution presented a digital reenactment of its destruction.
+
+        2019: Art historian Wendy Bellion published a book examining the monument's destruction and cultural afterlife.
+
+        2022: The exhibition Monuments: Commemoration and Controversy displayed surviving fragments and connected the statue to contemporary monument debates.
+
+        The statue is now remembered more for why it was taken down than why it was originally erected.`
+      ]
+    ]
+  },
+
+  // Shorakkopoch Rock Monument
+  "shorakkopoch": {
+    image: "image/Shorakkopoch.jpeg",
+    phases: [
+      [
+        "proposed",
+        "Proposed",
+
+        `Proposed by: The Peter Minuit Post 1247 of the American Legion.
+
+        The veterans' organization was responsible for establishing and dedicating the historical marker in 1954 as part of New York City's 300th anniversary celebrations.
+
+        Why was it proposed?
+
+        The boulder replaced the remains of a historic tulip tree traditionally associated with the purported transaction between Peter Minuit and Indigenous inhabitants.
+
+        Historical uncertainty: The exact year the monument was first proposed and the individual who originally suggested it remain unverified.`
+      ],
+      [
+        "funded",
+        "Funded",
+
+        `Identified sponsor: Peter Minuit Post 1247 of the American Legion.
+
+        Funding information:
+
+        • Funding type: Not independently verified.
+
+        • Total cost: Unknown.
+
+        • Government financial contribution: Not verified.
+
+        • Individual donors: Unknown.
+
+        Although the American Legion is credited with erecting the monument, it remains unclear whether the organization financed the entire project or received outside financial assistance.
+
+        The monument's sponsorship is documented on its original plaque.`
+      ],
+      [
+        "created",
+        "Created",
+
+        `Dedicated: 1954.
+
+        The boulder itself is naturally occurring; its establishment as a commemorative monument dates to 1954, when the bronze plaque was installed.
+
+        Why was it created?
+
+        • To commemorate New York City's 300th anniversary.
+
+        • To commemorate the purported acquisition of Manhattan by Peter Minuit in 1626.
+
+        • To acknowledge the historical tulip tree associated with the transaction.
+
+        • To acknowledge the Indigenous settlement that previously occupied the surrounding area.
+
+        Although the monument acknowledges Indigenous inhabitants, its historical narrative primarily focuses on Dutch acquisition and colonial settlement.`
+      ],
+      [
+        "celebrated",
+        "Celebrated",
+
+        `Who has supported or preserved the monument?
+
+        • Peter Minuit Post 1247, American Legion: Established and dedicated the monument.
+
+        • NYC Department of Parks and Recreation: Includes the monument within its public park collection.
+
+        • Local heritage enthusiasts: Document the marker and the history of the surrounding area.
+
+        Historically, the monument contributed to a commemorative narrative that presented Dutch colonial settlement as a foundational moment in New York City's development.
+
+        Important distinction: Preserving the historical marker does not necessarily mean endorsing the historical claims it makes.
+
+        No currently organized movement specifically supporting the original inscription has been identified.`
+      ],
+      [
+        "contested",
+        "Contested",
+
+        `Indigenous advocates, community activists, and scholars have directly challenged the monument's historical narrative.
+
+        Who contested the monument?
+
+        • Isabel Amarante: Launched a 2023 petition demanding replacement of the original plaque.
+
+        • Delaware Nation Historic Preservation Office: According to the petition, expressed support and willingness to consult on new signage.
+
+        • Petition signatories: Called for a memorial that presents history from a Lenape perspective.
+
+        • Curtis Zunigha, Lenape Center: Challenged the Eurocentric narrative of a peaceful purchase of Manhattan.
+
+        • Peter A. Douglas: Questioned the historical evidence identifying Inwood Hill Park as the transaction's location.
+
+        • Talbert and co-authors: Examined the plaque's role in perpetuating Indigenous erasure through public historical narratives.
+
+        Why was it contested?
+
+        Historical accuracy: No conclusive documentary evidence establishes that the transaction occurred at this particular location.
+
+        Colonial perspectives: The inscription presents Manhattan's acquisition primarily through the perspective of European settlers.
+
+        Land ownership: Indigenous advocates challenge the assumption that the parties shared the same understanding of permanent land ownership and transfer.
+
+        Indigenous erasure: The plaque's description of the tree as the final living connection to the Indigenous inhabitants suggests that their presence belongs exclusively to the past.
+
+        2023 Petition for Replacement:
+
+        On June 1, 2023, Isabel Amarante launched a petition titled "Replace the Colonial Plaque on Shorakapkok Rock in Inwood Hill Park."
+
+        The petition calls for the original plaque to be removed and replaced with an inscription developed by the leadership of the Delaware Nation. At the time of research, the petition had received more than 1,000 signatures.
+
+        Important distinction: The petition seeks to replace the plaque rather than destroy the boulder itself.`
+      ],
+      [
+        "renamed",
+        "Renamed",
+
+        `No documented formal renaming.
+
+        However, several spelling variations exist:
+
+        • Shorakkopoch Rock
+        • Shorakapok Rock
+        • Shorakapkok Rock
+        • Skorakopock
+
+        These variations reflect different historical transcriptions of the Indigenous place name associated with the area. They do not necessarily represent official changes to the monument's name.
+
+        Status: Not formally renamed; alternate names documented.`
+      ],
+      [
+        "removed",
+        "Removed",
+
+        `No confirmed removal. However, removal of the plaque has been proposed.
+
+        The 2023 petition specifically requests the removal and replacement of the bronze inscription. The sources reviewed do not establish that this demand has been implemented.
+
+        Status: Proposed removal of the plaque, not a confirmed removal of the monument.`
+      ],
+      [
+        "destroyed",
+        "Destroyed",
+
+        `No documented destruction of the monument.
+
+        However, the monument replaced a historical natural landmark that no longer survives.
+
+        Timeline of the site's transformation:
+
+        • Great Tulip Tree: Died in the 1930s.
+
+        • Remaining tree stump: Eventually removed.
+
+        • Commemorative boulder: Established in 1954.
+
+        • Original bronze plaque: Subject of a replacement petition in 2023.
+
+        The monument represents a form of commemorative replacement, where a historical natural landmark was replaced by a manufactured interpretation of its significance.`
+      ],
+      [
+        "reinterpreted",
+        "Reinterpreted",
+
+        `Yes. Its meaning has shifted from commemorating colonial acquisition toward generating discussions about Indigenous history, historical accuracy, and authority over public memory.
+
+        How has its meaning changed over time?
+
+        Before the 1930s: The tulip tree was associated with the legendary purchase of Manhattan.
+
+        1954: The boulder and plaque commemorated Dutch settlement and NYC's colonial origins.
+
+        2009: Historical research questioned whether the transaction occurred at this location.
+
+        2023: Community advocates demanded a replacement plaque reflecting Lenape perspectives.
+
+        2024: Indigenous advocates publicly challenged the broader narrative of Manhattan's purchase.
+
+        2026: Academic research examined the plaque as an example of Indigenous erasure in public spaces.
+
+        The monument has undergone conceptual reinterpretation without a confirmed physical alteration. Its original narrative is being challenged through scholarship, community advocacy, and alternative historical perspectives.`
+      ],
+      [
+        "forgotten",
+        "Forgotten",
+
+        `No, although it has limited public prominence compared with other Manhattan monuments.
+
+        The petition, contemporary reporting, and scholarly research demonstrate that the monument remains relevant to conversations surrounding Indigenous representation.
+
+        However, the monument raises another question: Does its inscription contribute to the collective forgetting of Indigenous histories, displacement, and continued presence?
+
+        Rather than being entirely forgotten itself, the monument has been criticized for perpetuating a historical narrative that overlooks the survival of Indigenous communities.`
+      ]
+    ]
+  },
+
+  // George Floyd Bust Monument
+  "floyd": {
+    image: "image/floyd.jpeg",
+    phases: [
+      [
+        "proposed",
+        "Proposed",
+
+        `Proposed by: Chris Carnabuci, in collaboration with Confront Art and Terrence Floyd.
+
+        When was it proposed?
+
+        Summer 2020: Carnabuci began creating smaller sculptures as an artistic response to George Floyd's murder and the nationwide protests.
+
+        April 2021: Lindsay Eshelman, co-founder of Confront Art, met Terrence Floyd, George Floyd's brother. This meeting helped develop the project into a larger public art installation.
+
+        Family involvement: Terrence Floyd approved the project and participated in determining how his brother would be represented.`
+      ],
+      [
+        "funded",
+        "Funded",
+
+        `Primary organizing and production partner: Confront Art, working alongside the We Are Floyd Foundation.
+
+        Who contributed to the project?
+
+        • Confront Art: Project development, production, and exhibition coordination.
+
+        • Andrew Cohen and Lindsay Eshelman: Co-founders of Confront Art.
+
+        • Chris Carnabuci: Artistic design and fabrication.
+
+        • We Are Floyd Foundation: Community and charitable partnership.
+
+        • NYC Parks: Institutional support for the Manhattan exhibition.
+
+        • Union Square Partnership: Public exhibition partnership.
+
+        Financial information: The exact financial contributions, production budget, and individual donors have not been verified.
+
+        Important distinction: Government authorization and exhibition support should not automatically be classified as government funding.`
+      ],
+      [
+        "created",
+        "Created",
+
+        `Date developed: 2020–2021.
+
+        Date publicly unveiled: June 19, 2021.
+
+        Artist/sculptor: Chris Carnabuci.
+
+        3D model creators: Daniel Edwards and Rodman Edwards.
+
+        Medium: Layered, precision-cut plywood.
+
+        Dimensions: Approximately six-foot bust on a pedestal.
+
+        Original location: Flatbush and Nostrand Avenues, Brooklyn.
+
+        Dedication: Juneteenth, 2021.
+
+        Why was it created?
+
+        • Honor George Floyd's life and memory.
+
+        • Raise awareness of racial injustice and police brutality.
+
+        • Encourage conversations about systemic racism.
+
+        • Provide a publicly accessible space for remembrance.
+
+        • Support charitable organizations and continued community activism.
+
+        Historical significance: The choice of Juneteenth connected Floyd's commemoration with the broader history of Black freedom and civil rights in the United States.`
+      ],
+      [
+        "celebrated",
+        "Celebrated",
+
+        `Who celebrated and supported the monument?
+
+        • Terrence Floyd: Supported the public commemoration of his brother.
+
+        • We Are Floyd Foundation: Connected the artwork with community advocacy.
+
+        • Chris Carnabuci: Created the work to encourage social awareness and dialogue.
+
+        • Confront Art: Promoted public art as a means of addressing social issues.
+
+        • Farah Louis: NYC Council member who supported its Brooklyn installation and restoration.
+
+        • Papoose: Spoke at the Juneteenth unveiling and contributed words displayed on the pedestal.
+
+        • Community members and volunteers: Participated in celebrations and restoration efforts.
+
+        • NYC Parks and Union Square Partnership: Supported its subsequent Manhattan exhibition.
+
+        Public celebration: The monument's unveiling brought together Floyd's family, local residents, elected officials, and advocates for racial justice.`
+      ],
+      [
+        "contested",
+        "Contested",
+
+        `Was it contested: Yes. The sculpture experienced two documented incidents of vandalism in 2021.
+
+        Timeline of opposition:
+
+        • June 24, 2021 — Brooklyn: The sculpture was defaced with black paint and markings associated with a white supremacist organization.
+
+        • October 3, 2021 — Manhattan: An individual splashed gray paint across the sculpture's face during its Union Square exhibition.
+
+        Who contested the monument?
+
+        The NYPD investigated both incidents. The Brooklyn incident contained explicit white supremacist imagery, while the exact motivation behind the Manhattan incident was not established in the sources reviewed.
+
+        Form of contestation: The vandalism can be understood as a form of contestation through physical intervention, rather than a formal petition or government-led campaign to remove the monument.
+
+        Important distinction: No documented organized public campaign demanding the statue's permanent removal was identified in the research.`
+      ],
+      [
+        "renamed",
+        "Renamed",
+
+        `Was it renamed: No.
+
+        Original title: FLOYD.
+
+        When the sculpture moved to Manhattan, it became part of a larger public art exhibition titled SEEINJUSTICE, alongside sculptures of Breonna Taylor and John Lewis.
+
+        Important distinction: This was a change in exhibition context, not a formal renaming of the individual artwork.`
+      ],
+      [
+        "removed",
+        "Removed",
+
+        `Was it removed: Yes, through a planned relocation rather than a forced removal.
+
+        Timeline of relocation and restoration:
+
+        June 19, 2021 — Brooklyn: Unveiled at Flatbush Junction as a temporary public art installation.
+
+        June 24, 2021 — Vandalized: Organizers and local officials began coordinating repairs.
+
+        October 1, 2021 — Manhattan: Exhibited in Union Square as part of SEEINJUSTICE.
+
+        October 3, 2021 — Vandalized again: Subsequently cleaned and restored.
+
+        November 2021 — Refurbished: Underwent further restoration following the public exhibitions.
+
+        December 2021 — Auction announced: Sotheby's announced that the sculpture would be offered at auction to benefit charitable organizations.
+
+        Important distinction: Its relocation to Manhattan was already planned before the first incident of vandalism. Therefore, the vandalism should not be identified as the primary cause of its removal from Brooklyn.`
+      ],
+      [
+        "destroyed",
+        "Destroyed",
+
+        `Was it destroyed: No. The monument was vandalized twice but was restored.
+
+        Restoration: The original wooden sculpture was refurbished in November 2021.
+
+        Commercial art market: Sotheby's subsequently announced its intended sale, with proceeds supporting charitable causes associated with Floyd and Taylor.
+
+        This introduced another phase in the monument's life cycle: its transition from a publicly exhibited memorial to an artwork offered on the commercial art market.
+
+        Current whereabouts: The final auction outcome, current ownership, and present physical location have not been verified.
+
+        Database status: Removed, relocated, vandalized, and restored; not destroyed as of its last verified documentation.`
+      ],
+      [
+        "reinterpreted",
+        "Reinterpreted",
+
+        `Was it reinterpreted: Yes. Its meaning has expanded through relocation, vandalism, restoration, and its relationship with the commercial art market.
+
+        How has its meaning evolved?
+
+        2020 — Artistic conception: An artist's personal response to racial injustice and George Floyd's murder.
+
+        June 2021 — Brooklyn installation: A community memorial connecting Floyd's legacy with Juneteenth and Black liberation.
+
+        June 2021 — Vandalism: Became a physical representation of ongoing racial hostility.
+
+        October 2021 — Manhattan installation: Became part of a collective narrative about racial justice and civil rights alongside Breonna Taylor and John Lewis.
+
+        October–November 2021 — Restoration: Community participation in restoring the sculpture reinforced its significance as a symbol of solidarity and resistance.
+
+        December 2021 — Auction announcement: Introduced a charitable and commercial dimension to the artwork's purpose.
+
+        Scholarly interpretation: In their 2022 article, "Monumentality, Memoryscapes, and the Politics of Place," Reuben Rose-Redwood and his co-authors discuss the Brooklyn George Floyd statue. They examine how its installation and subsequent vandalism demonstrate the competing political and cultural values associated with public commemorative spaces.
+
+        The statue's meaning has not been entirely replaced. Instead, its experiences have added new layers of significance to its original purpose.`
+      ],
+      [
+        "forgotten",
+        "Forgotten",
+        `Was it forgotten: Undetermined. Its public visibility has diminished, but its historical memory has been preserved.
+
+        Although the sculpture is no longer displayed at its original Brooklyn location, it remains documented through:
+
+        • Scholarly publications.
+        • Photographs and digital documentation.
+        • Contemporary news coverage.
+        • Exhibition records.
+        • Auction documentation.
+        • Records of community-led restoration.
+
+        Current public engagement: There is insufficient evidence to determine whether this particular sculpture continues to receive active public engagement.
+
+        Important distinction: A monument's absence from public space does not necessarily mean that it has been forgotten. Its historical memory can continue to be preserved through documentation, even when its physical location remains unknown.`
+      ]
+    ]
   }
 };
+
+
+
 
 /* Stores the research sources for each monument */
 const monumentSources = {
@@ -864,6 +1678,46 @@ const monumentSources = {
       title: "Love Letter to Marsha P. Johnson — Source 2",
       url: "PASTE-MARSHA-SOURCE-URL-HERE"
     }
+  ],
+  "aids-memorial": [
+    {
+      title: "New York City AIDS Memorial — Source 1",
+      url: "PASTE-AIDS-MEMORIAL-SOURCE-URL-HERE"
+    },
+    {
+      title: "New York City AIDS Memorial — Source 2",
+      url: "PASTE-AIDS-MEMORIAL-SOURCE-URL-HERE"
+    }
+  ],
+  "king-george": [
+    {
+      title: "Equestrian Statue of King George III — Source 1",
+      url: "PASTE-KING-GEORGE-SOURCE-URL-HERE"
+    },
+    {
+      title: "Equestrian Statue of King George III — Source 2",
+      url: "PASTE-KING-GEORGE-SOURCE-URL-HERE"
+    }
+  ],
+  "shorakkopoch": [
+    {
+      title: "Shorakkopoch Rock — Source 1",
+      url: "PASTE-SHORAKKOPOCH-SOURCE-URL-HERE"
+    },
+    {
+      title: "Shorakkopoch Rock — Source 2",
+      url: "PASTE-SHORAKKOPOCH-SOURCE-URL-HERE"
+    }
+  ],
+  "floyd": [
+    {
+      title: "The Bust of George Floyd — Source 1",
+      url: "PASTE-FLOYD-SOURCE-URL-HERE"
+    },
+    {
+      title: "The Bust of George Floyd — Source 2",
+      url: "PASTE-FLOYD-SOURCE-URL-HERE"
+    }
   ]
 };
 
@@ -915,6 +1769,10 @@ const svgNS = "http://www.w3.org/2000/svg";
 
 /* Updates the diagram when phases are selected */
 function renderDiagram() {
+
+   // Prevents arrow calculations while the diagram is hidden
+  if (document.querySelector(".diagram").hidden) return;
+
 
   // Removes old cards and arrows
   cards.innerHTML = "";
@@ -1198,3 +2056,344 @@ showSelectedPhase();
 updateSources();
 /* Keeps arrows aligned when the window changes size */
 window.addEventListener("resize", renderDiagram);
+
+/* =========================================
+   CATEGORY COMPARISON INFORMATION
+   ========================================= */
+
+const comparisonCategories = {
+
+  // 1. Official vs. DIY
+  "official-diy": {
+    leftLabel: "Official",
+    rightLabel: "DIY",
+
+    leftMonument: "gay-liberation",
+    rightMonument: "marsha",
+
+    leftName: "Gay Liberation Monument",
+    rightName: "A Love Letter to Marsha",
+
+    color: "#EFB1C5",
+
+    description: `REASONING PARAGRAPH HERE.`
+  },
+
+  // 2. Removed vs. Reinterpreted
+  "removed-reinterpreted": {
+    leftLabel: "Removed",
+    rightLabel: "Reinterpreted",
+
+    leftMonument: "sims",
+    rightMonument: "columbus",
+
+    leftName: "J. Marion Sims Monument",
+    rightName: "Christopher Columbus Monument",
+
+    color: "#D4C2EB",
+
+    description: `REASONING PARAGRAPH HERE.`
+  },
+
+  // 3. Celebrated vs. Controversial
+  "celebrated-controversial": {
+    leftLabel: "Celebrated",
+    rightLabel: "Controversial",
+
+    leftMonument: "aids-memorial",
+    rightMonument: "roosevelt",
+
+    leftName: "New York City AIDS Memorial",
+    rightName: "Theodore Roosevelt Monument",
+
+    color: "#F8CBA4",
+
+    description: `REASONING PARAGRAPH HERE.`
+  },
+
+  // 4. Destroyed vs. Still Present
+  "destroyed-present": {
+    leftLabel: "Destroyed",
+    rightLabel: "Still Present",
+
+    leftMonument: "king-george",
+    rightMonument: "shorakkopoch",
+
+    leftName: "King George III Monument",
+    rightName: "Shorakkopoch Rock",
+
+    color: "#D1D9B7",
+
+    description: `REASONING PARAGRAPH HERE.`
+  },
+
+  // 5. Remembered vs. Forgotten
+  "remembered-forgotten": {
+    leftLabel: "Forgotten",
+    rightLabel: "Remembered",
+
+    leftMonument: "floyd",
+    leftName: "George Floyd Bust",
+
+    singleImage: true,
+
+    color: "#B5CDF1",
+
+    description: `REASONING PARAGRAPH HERE.`
+  }
+
+};
+/* =========================================
+   CATEGORY COMPARISON INTERACTION
+   ========================================= */
+
+// Connects the category explorer to HTML
+const categorySelect =
+  document.getElementById("category-select");
+
+const comparisonSection =
+  document.getElementById("category-comparison");
+
+const comparisonImages =
+  document.getElementById("comparison-images");
+
+const comparisonDescription =
+  document.getElementById("comparison-description");
+
+const comparisonArrowLines =
+  document.getElementById("comparison-arrow-lines");
+
+const originalDiagram =
+  document.querySelector(".diagram");
+
+
+// Creates the photographs and labels
+function createComparisonMonument(key, label, name) {
+
+  const container = document.createElement("div");
+  container.className = "comparison-monument";
+
+  if (label) {
+    const heading = document.createElement("h3");
+    heading.textContent = label;
+    container.appendChild(heading);
+  }
+
+  const image = document.createElement("img");
+
+  // Reuses the original monument photograph
+  image.src = monuments[key].image;
+  image.alt = name;
+
+  const monumentName = document.createElement("h4");
+  monumentName.textContent = name;
+
+  container.append(image, monumentName);
+
+  return container;
+}
+
+
+// Draws a connecting arrow
+function drawComparisonArrow(x1, y1, x2, y2) {
+
+  const line = document.createElementNS(svgNS, "line");
+
+  line.setAttribute("x1", x1);
+  line.setAttribute("y1", y1);
+  line.setAttribute("x2", x2);
+  line.setAttribute("y2", y2);
+
+  line.setAttribute("stroke", "black");
+  line.setAttribute("stroke-width", "2");
+
+  line.setAttribute(
+    "marker-end",
+    "url(#comparison-arrowhead)"
+  );
+
+  comparisonArrowLines.appendChild(line);
+}
+
+
+// Displays sources for the monuments being compared
+function updateComparisonSources(category) {
+
+  sourcesList.innerHTML = "";
+
+  const keys = category.singleImage
+    ? [category.leftMonument]
+    : [category.leftMonument, category.rightMonument];
+
+  sourcesMonumentTitle.textContent = category.singleImage
+    ? category.leftName
+    : category.leftName + " & " + category.rightName;
+
+  keys.forEach(key => {
+
+    (monumentSources[key] || []).forEach(source => {
+
+      const item = document.createElement("li");
+      const link = document.createElement("a");
+
+      link.href = source.url;
+      link.textContent = source.title;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+
+      item.appendChild(link);
+      sourcesList.appendChild(item);
+
+    });
+
+  });
+
+}
+
+
+// Displays the selected category
+function showCategoryComparison() {
+
+  const category =
+    comparisonCategories[categorySelect.value];
+
+  // Returns to the original monument explorer
+  if (!category) {
+    returnToMonument();
+    return;
+  }
+
+  // Hides the original monument diagram
+  originalDiagram.hidden = true;
+
+  // Displays the category comparison
+  comparisonSection.hidden = false;
+
+  // Removes the previous comparison
+  comparisonImages.innerHTML = "";
+  comparisonArrowLines.innerHTML = "";
+
+  comparisonImages.classList.remove(
+    "single-comparison"
+  );
+
+  // Applies the category's corresponding color
+  comparisonSection.style.setProperty(
+    "--comparison-color",
+    category.color
+  );
+
+
+  // Special layout for George Floyd
+  if (category.singleImage) {
+
+    comparisonImages.classList.add(
+      "single-comparison"
+    );
+
+    const leftLabel = document.createElement("div");
+    leftLabel.className = "comparison-side-label";
+    leftLabel.textContent = category.leftLabel;
+
+    const monument = createComparisonMonument(
+      category.leftMonument,
+      "",
+      category.leftName
+    );
+
+    const rightLabel = document.createElement("div");
+    rightLabel.className = "comparison-side-label";
+    rightLabel.textContent = category.rightLabel;
+
+    comparisonImages.append(
+      leftLabel,
+      monument,
+      rightLabel
+    );
+
+    // One arrow underneath the centered photograph
+    drawComparisonArrow(500, 5, 500, 115);
+
+  } else {
+
+    // Creates the monument on the left
+    const leftMonument = createComparisonMonument(
+      category.leftMonument,
+      category.leftLabel,
+      category.leftName
+    );
+
+    // Creates the VS circle
+    const versus = document.createElement("div");
+    versus.className = "comparison-vs";
+    versus.textContent = "VS.";
+
+    // Creates the monument on the right
+    const rightMonument = createComparisonMonument(
+      category.rightMonument,
+      category.rightLabel,
+      category.rightName
+    );
+
+    comparisonImages.append(
+      leftMonument,
+      versus,
+      rightMonument
+    );
+
+    // Two arrows pointing toward the reasoning box
+    drawComparisonArrow(210, 5, 420, 115);
+    drawComparisonArrow(790, 5, 580, 115);
+
+  }
+
+  // Displays your reasoning paragraph
+  comparisonDescription.textContent =
+    category.description;
+
+  // Displays research sources for the comparison
+  updateComparisonSources(category);
+
+}
+
+
+// Returns to the individual monument explorer
+function returnToMonument() {
+
+  categorySelect.value = "";
+
+  comparisonSection.hidden = true;
+  originalDiagram.hidden = false;
+
+  renderDiagram();
+  updateSources();
+
+}
+
+
+// Opens a comparison when a category is selected
+categorySelect.addEventListener(
+  "change",
+  showCategoryComparison
+);
+
+
+// Returns to the monument when another monument is selected
+monumentSelect.addEventListener(
+  "change",
+  returnToMonument
+);
+
+
+// Returns to the monument when a phase is selected
+phaseSelect.addEventListener(
+  "change",
+  returnToMonument
+);
+
+
+// Returns to the monument when Clear All is clicked
+clearButton.addEventListener(
+  "click",
+  returnToMonument
+);
