@@ -25,7 +25,7 @@
     <h1>Who Put You Here?</h1>
 
     <!-- Website subtitle -->
-    <p class="subtitle">
+    <p class="website-subtitle">
       Exploring the Life Cycle of Monuments and Public Memory
     </p>
 
@@ -47,11 +47,7 @@
       presence means to different people.
     </p>
 
-   <!-- Life cycle chart below the project overview -->
-      <div class="lifecycle-chart">
-        <img src="image/lifecycle-chart.jpeg"
-          alt="Circular infographic illustrating the ten phases of a monument's life cycle, from proposed and funded to reinterpreted and forgotten.">
-      </div>
+
 
     <!-- Introduces the project to visitors -->
     <section class="project-overview">
@@ -60,7 +56,7 @@
       <!-- project overview paragraphs-->
 
       <p>
-        The Life Cycle explores <strong>the life cycle of 10 monuments</strong>,
+        The Life Cycle explores <strong>the life cycle of 9 monuments</strong>,
         examining how societies decide what they want to remember, celebrate,
         or forget publicly. Through this project, I investigate the history
         and purpose behind each monument, including who proposed it, who
@@ -68,16 +64,28 @@
         over time.
       </p>
 
+      <!-- Life cycle chart below the project overview -->
+      <div class="lifecycle-chart">
+        <img src="image/lifecycle-chart.jpeg"
+          alt="Circular infographic illustrating the ten phases of a monument's life cycle, from proposed and funded to reinterpreted and forgotten.">
+      </div>
+
       <p>
         The project examines five categories: <strong>“Official vs. DIY, Removed vs.
-        Reinterpreted, Celebrated vs. Controversial, Destroyed vs. Still
-        present, and Remembered vs. Forgotten.</strong> Each category features two
+          Reinterpreted, Celebrated vs. Controversial, Destroyed vs. Still
+          present, and Remembered vs. Forgotten.</strong> Each category features two
         contrasting monuments, although some may fall into more than one
         category. By exploring these differences, the project considers how
         monuments created through official channels compare with those
         created by communities, and how their meanings and public
         perceptions change over time.
       </p>
+
+      <!-- VS. comparison chart below the title explanation -->
+      <div class="versus-chart">
+        <img src="image/versus.jpg"
+          alt="Ten monuments compared across five categories: Official versus DIY, Removed versus Reinterpreted, Celebrated versus Controversial, Destroyed versus Still Present, and Forgotten versus Remembered.">
+      </div>
 
       <p>
         Through an interactive diagram, visitors can select a monument
@@ -94,11 +102,7 @@
         spaces and how those decisions reflect the values of society.
       </p>
 
-    <!-- VS. comparison chart below the title explanation -->
-<div class="versus-chart">
-  <img src="image/versus.jpg"
-       alt="Ten monuments compared across five categories: Official versus DIY, Removed versus Reinterpreted, Celebrated versus Controversial, Destroyed versus Still Present, and Forgotten versus Remembered.">
-</div>
+
 
     </section>
   </header>
@@ -119,12 +123,17 @@
       <label for="monument-select">Choose a monument:</label>
 
       <select id="monument-select">
-          <option value="gay-liberation">Gay Liberation Monument</option>
-          <option value="marsha">Love Letter to Marsha P. Johnson</option>
+        <option value="gay-liberation">Gay Liberation Monument</option>
+        <option value="marsha">Love Letter to Marsha P. Johnson</option>
         <option value="sims">J. Marion Sims Monument</option>
-        <option value="roosevelt">Theodore Roosevelt Monument</option>
         <option value="columbus">Christopher Columbus Monument</option>
+        <option value="aids-memorial"> New York City AIDS Memorial Park</option>
+        <option value="roosevelt">Theodore Roosevelt Monument</option>
+        <option value="king-george">Equestrian Statue of King George III</option>
+        <option value="shorakkopoch">Shorakkopoch Rock</option>
+        <option value="floyd">The Bust of George Floyd</option>
       </select>
+
 
       <label for="phase-select">Choose a phase:</label>
 
@@ -147,6 +156,49 @@
       <button id="clear-all">Clear All</button>
     </div>
 
+    <h2 class="explorer-title">
+  Explore the Connections Between Monuments
+</h2>
+
+    <!-- Category comparison dropdown menu -->
+    <div class="category-controls">
+      <label for="category-select">Choose a category:</label>
+
+      <select id="category-select">
+        <option value="">--Select a category--</option>
+        <option value="official-diy">Official vs. DIY</option>
+        <option value="removed-reinterpreted">Removed vs. Reinterpreted</option>
+        <option value="celebrated-controversial">Celebrated vs. Controversial</option>
+        <option value="destroyed-present">Destroyed vs. Still Present</option>
+        <option value="remembered-forgotten">Remembered vs. Forgotten</option>
+      </select>
+    </div>
+
+    <!-- Interactive category comparison display -->
+    <section id="category-comparison" hidden>
+
+      <div id="comparison-images"></div>
+
+      <!-- Connecting arrows -->
+      <svg id="comparison-arrows" viewBox="0 0 1000 120" aria-hidden="true">
+
+        <defs>
+          <marker id="comparison-arrowhead" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+            <path d="M0,0 L8,3 L0,6" fill="none" stroke="black" stroke-width="1.5" />
+          </marker>
+        </defs>
+
+        <g id="comparison-arrow-lines"></g>
+
+      </svg>
+
+      <!-- Category reasoning paragraph -->
+      <div id="comparison-reasoning">
+        <h3>Why I Chose This Comparison</h3>
+        <p id="comparison-description"></p>
+      </div>
+
+    </section>
 
     <!-- Main diagram containing arrows, image, and cards -->
     <div class="diagram">
@@ -167,7 +219,7 @@
 
       <!-- Central monument photograph -->
       <div class="monument">
-        <img src="image/gay-liberation.jpg" alt="Gay Liberation sculpture in Christopher Park">
+        <img src="image/gay-liberation.jpeg" alt="Gay Liberation sculpture in Christopher Park">
       </div>
 
       <!-- JavaScript adds the selected phase cards here -->
@@ -175,6 +227,52 @@
 
     </div>
     <!-- End of monument diagram -->
+    <!-- Conclusion Section -->
+    <section class="conclusion-section">
+
+      <hr class="section-divider">
+
+      <h2>Conclusion</h2>
+
+      <p>
+        What inspired me to pursue this digital humanities project was my natural curiosity about the many monuments
+        scattered throughout Manhattan and how their significance has changed over time. You can walk through a familiar
+        neighborhood and suddenly encounter a monument memorializing someone you may not recognize, leaving you
+        wondering
+        why that particular person was chosen and who was responsible for making that decision. Whether it is because of
+        their accomplishments, what they represent within a community, or the importance of seeing that representation
+        in a public space, is a purpose behind a monument’s creation.
+      </p>
+
+      <p>
+        However, monuments are a form of public art, and like all art, they are subjective. Although a monument may have
+        originally been created as an expression of gratitude, appreciation, or remembrance, its intended meaning may
+        not align with how the public perceives it. This is why I chose to develop a <strong>life cycle that examines
+          how
+          monuments are proposed, funded, created, celebrated, contested, renamed, removed, destroyed, reinterpreted,
+          and forgotten</strong>. These ten phases are not intended to suggest that every monument follows the same
+        path, but
+        rather to acknowledge the different circumstances, decisions, and public responses that can shape its existence.
+      </p>
+
+      <p>
+        Through this interactive project, <strong>I want users to have the freedom to guide their own discoveries,
+          historical facts, and develop their own interpretations</strong> rather than be told how they should perceive
+        a
+        particular monument. I hope this project encourages people to become more curious about the monuments they
+        encounter in their everyday lives recognizing that their physical presence does not necessarily guarantee
+        their acceptance, permanence, or remembrance.
+      </p>
+
+
+      <p class="conclusion-final">
+        A monument’s story does not end once it is placed on a pedestal; it continues to evolve alongside the society
+        that surrounds it.
+      </p>
+
+    </section>
+
+    <hr class="section-divider">
 
     <!-- Sources used to research the monuments -->
     <section class="sources-section">
@@ -194,6 +292,8 @@
       <ul class="sources-list" id="sources-list"></ul>
 
     </section>
+
+
   </main>
 
   <!-- Connects JavaScript for interactive features -->
