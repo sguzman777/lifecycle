@@ -1,4 +1,14 @@
 /* Overall website appearance */
+
+/* Custom font for the main website title */
+@font-face {
+  font-family: 'Old Wise Lord';
+  src: url('font/OldWiseLord-Regular.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 body {
   background-color: #fff8eb;
   color: black;
@@ -21,7 +31,7 @@ header {
 }
 
 /* Styles the paragraph explaining "Who Put You Here?" */
-.title-explanation{
+.title-explanation {
   max-width: 1100px;
   margin: 24px auto 35px;
   padding: 0 20px;
@@ -30,10 +40,49 @@ header {
   text-align: center;
 }
 
+/* Conclusion section below the monument explorer */
+.conclusion-section {
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+/* Conclusion heading */
+.conclusion-section h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Conclusion paragraph formatting */
+.conclusion-section p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 20px auto;
+}
+
+/* Emphasizes the final statement of the project */
+.conclusion-section .conclusion-final {
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 30px;
+}
+
 /* Main title font and size */
 h1 {
-  font-family: 'Fredericka the Great', serif;
-  font-size: 42px;
+  font-family: 'Old Wise Lord', serif;
+  font-size: 160px;
+  font-weight: normal;
+  margin-bottom: 0;
+  line-height: 1.1;
+}
+
+/* Enlarges the website subtitle */
+.website-subtitle {
+  font-size: 24px;
+  text-align: center;
+  margin-top: 10px;
 }
 
 /* Position of the dropdown menu and button */
@@ -266,8 +315,21 @@ h1 {
   margin-top: 0;
 }
 
-/* Phase card colors matching the Life Cycle chart */
+/* Centers and lowers ONLY these five monument images */
+.diagram:has(img[src="image/gay-liberation.jpeg"]) .monument,
+.diagram:has(img[src="image/aids-memorial.jpeg"]) .monument,
+.diagram:has(img[src="image/king-george.jpeg"]) .monument,
+.diagram:has(img[src="image/Shorakkopoch.jpeg"]) .monument,
+.diagram:has(img[src="image/floyd.jpeg"]) .monument {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: auto;
+  transform: translate(-50%, -50%);
+}
 
+/* Phase card colors matching the Life Cycle chart */
 /* 1. Proposed — soft peach */
 .phase-card.proposed {
   background-color: #F7D6A8;
@@ -317,3 +379,172 @@ h1 {
 .phase-card.forgotten {
   background-color: #B9C3B1;
 }
+
+
+/* =========================================
+   CATEGORY COMPARISON EXPLORER
+   ========================================= */
+
+/* Centers the new category dropdown */
+.category-controls {
+  text-align: center;
+  margin: 0 auto 35px;
+}
+
+/* Matches the existing dropdown menu styling */
+.category-controls select {
+  padding: 10px 15px;
+  margin: 8px;
+  font-size: 15px;
+}
+
+/* Overall size and positioning of the comparison */
+#category-comparison {
+  width: 90%;
+  max-width: 1000px;
+  margin: 35px auto 50px;
+}
+
+/* Arranges the two monuments side by side */
+#comparison-images {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 70px minmax(0, 1fr);
+  align-items: center;
+  gap: 25px;
+}
+
+/* Individual monument within the comparison */
+.comparison-monument {
+  min-width: 0;
+  text-align: center;
+}
+
+/* Category headings above the photographs */
+.comparison-monument h3 {
+  font-size: 36px;
+  font-weight: bold;
+  margin: 0 0 20px;
+}
+
+/* Displays original monument photographs */
+.comparison-monument img {
+  display: block;
+  width: 100%;
+  height: 350px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+/* Monument names underneath the photographs */
+.comparison-monument h4 {
+  font-size: 18px;
+  margin: 15px 0 0;
+}
+
+/* Colored VS circle between the photographs */
+.comparison-vs {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  background-color: var(--comparison-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  font-weight: bold;
+  transform: translateX(35px);
+}
+
+/* Centers ONLY the Destroyed vs. Still Present VS circle */
+#comparison-images:has(img[src="image/king-george.jpeg"]) .comparison-vs {
+  transform: translateX(0px);
+  justify-self: center;
+}
+
+/* Connecting arrows below the photographs */
+#comparison-arrows {
+  display: block;
+  width: 100%;
+  height: 120px;
+  margin: 0 auto;
+}
+
+/* Colored reasoning paragraph box */
+#comparison-reasoning {
+  width: 85%;
+  max-width: 850px;
+  box-sizing: border-box;
+  margin: 0 auto 40px;
+  padding: 25px 30px;
+  background-color: var(--comparison-color);
+  border: 2px solid black;
+  text-align: left;
+}
+
+/* Reasoning box heading */
+#comparison-reasoning h3 {
+  font-size: 22px;
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+/* Reasoning paragraph formatting */
+#comparison-description {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 0;
+  white-space: pre-line;
+}
+
+/* Special layout for George Floyd */
+#comparison-images.single-comparison {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr) minmax(0, 1fr);
+}
+
+/* Forgotten and Remembered labels */
+.comparison-side-label {
+  font-size: 36px;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Keeps inactive diagrams hidden */
+#category-comparison[hidden],
+.diagram[hidden] {
+  display: none;
+}
+
+/* Adjusts the comparison for smaller screens */
+@media (max-width: 600px) {
+
+  #comparison-images {
+    grid-template-columns: minmax(0, 1fr) 40px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .comparison-monument img {
+    height: 200px;
+  }
+
+  .comparison-monument h3,
+  .comparison-side-label {
+    font-size: 16px;
+  }
+
+  .comparison-monument h4 {
+    font-size: 14px;
+  }
+
+  .comparison-vs {
+    width: 40px;
+    height: 40px;
+    font-size: 16px;
+  }
+
+  #comparison-reasoning {
+    width: 100%;
+    padding: 20px;
+  }
+
+}
+
