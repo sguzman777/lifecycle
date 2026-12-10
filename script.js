@@ -333,8 +333,8 @@ const monuments = {
     phases: phases
   },
 
-  roosevelt: {
-    image: "image/roosevelt.jpeg",
+  Roosevelt: {
+    image: "image/Roosevelt.jpeg",
     phases: [
 
       // teddy rosevelt Monument
