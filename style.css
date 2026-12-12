@@ -72,17 +72,20 @@ header {
 /* Main title font and size */
 h1 {
   font-family: 'Old Wise Lord', serif;
-  font-size: 160px;
+  font-size: 140px;
   font-weight: normal;
   margin-bottom: 0;
   line-height: 1.1;
 }
 
 /* Enlarges the website subtitle */
+/* Website subtitle */
 .website-subtitle {
-  font-size: 24px;
-  text-align: center;
-  margin-top: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 10px;
+    color: #800020;
 }
 
 /* Position of the dropdown menu and button */
@@ -287,12 +290,15 @@ h1 {
 }
 
 /* Name of the monument above its sources */
+/* Monument reference subheadings */
 #sources-monument-title {
-  font-size: 18px;
-  font-weight: bold;
-  text-align: left;
-  margin-top: 25px;
-  margin-bottom: 15px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    color: #800020;
+    text-align: left;
+    margin-top: 25px;
+    margin-bottom: 15px;
 }
 
 /* Keeps the sources visible below the selected monument */
@@ -313,6 +319,23 @@ h1 {
 /* Reduces extra space above the sources */
 .sources-section {
   margin-top: 0;
+}
+
+/* Monument Explorer Headings and OR Separator */
+.explorer-title {
+    font-family: 'Old Wise Lord', serif;
+    font-size: 48px;
+    font-weight: normal;
+    color: #050505;
+    text-align: center;
+}
+
+.explorer-or {
+    font-family: 'Old Wise Lord', serif;
+    font-size: 50px;
+    font-weight: normal;
+    color: #800020;
+    text-align: center;
 }
 
 /* Centers and lowers ONLY these five monument images */
@@ -546,5 +569,126 @@ h1 {
     padding: 20px;
   }
 
+}
+
+.explorer-or {
+    font-family: 'Old Wise Lord', serif;
+    font-size: 35px;
+    font-weight: normal;
+    color: #800020;
+    text-align: center;
+    margin: 25px auto;
+}
+
+/* Matching Project Overview, Conclusion, and Methodologies Headings */
+.project-overview h2,
+.conclusion-section h2,
+.sources-section h2,
+.methodologies-section h2 {
+    font-family: 'Old Wise Lord', serif;
+    font-size: 48px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+/* Methodologies Section */
+.methodologies-section h2 {
+    font-family: 'Old Wise Lord', serif;
+    font-size: 48px;
+    font-weight: normal;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.methodologies-section {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.methodologies-section p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 20px auto;
+}
+
+/* Digital Humanities References Heading */
+.methodologies-section h3 {
+    font-size: 18px;
+    font-weight: bold;
+    color: #800020;
+    margin-top: 30px;
+    margin-bottom: 20px;
+}
+
+.methodologies-references {
+    text-align: left;
+    padding-left: 25px;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.methodologies-references a {
+    color: #020202;
+    text-decoration: underline;
+}
+
+.methodologies-references a:hover {
+    color: #cc171b;
+}
+/* Methodologies reference list spacing */
+
+.methodologies-references > li {
+    margin-bottom: 18px;
+}
+
+.methodologies-references ul {
+    margin-top: 10px;
+    padding-left: 25px;
+}
+
+.methodologies-references ul li {
+    margin-bottom: 6px;
+}
+
+/* Colored blocks behind comparison category headings */
+.comparison-monument h3,
+.comparison-side-label {
+    background-color: var(--comparison-color);
+    padding: 12px 25px;
+    width: fit-content;
+    margin: 0 auto 20px;
+    border-radius: 0;
+    text-align: center;
+}
+
+/* Visible scrollbars inside phase cards */
+
+.phase-card {
+    overflow-y: scroll;
+    overflow-x: hidden;
+}
+
+/* Scrollbar width */
+.phase-card::-webkit-scrollbar {
+    width: 10px;
+}
+
+/* Scrollbar background */
+.phase-card::-webkit-scrollbar-track {
+    background: rgba(251, 246, 246, 0.731);
+}
+
+/* Scrollbar handle */
+.phase-card::-webkit-scrollbar-thumb {
+    background: #7f7e7e;
+    border-radius: 5px;
+}
+
+/* Scrollbar when hovered over */
+.phase-card::-webkit-scrollbar-thumb:hover {
+    background: #070707;
 }
 
