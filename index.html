@@ -92,8 +92,8 @@
         and explore the different phases of its life cycle, from its
         proposal and funding to its celebration, controversy, removal,
         or reinterpretation. Rather than following a linear narrative,
-        visitors can choose which phases to explore and compare how each
-        has shaped a monument's public meaning and significance.
+        <strong>visitors can choose which phases to explore and compare how each
+          has shaped a monument's public meaning and significance.</strong>
       </p>
 
       <p>
@@ -112,17 +112,16 @@
     <hr class="section-divider">
 
     <!-- Introduces the interactive monument explorer -->
-    <h2 class="explorer-title">
-      Choose a Monument and Explore Its Phases
-    </h2>
+    <h2 class="explorer-title">Choose a Monument and Explore Its Phases</h2>
 
     <!-- Dropdown menu and Clear All button -->
     <div class="controls">
 
       <!-- Selects which monument to explore -->
-      <label for="monument-select">Choose a monument:</label>
+      <label for="monument-select">Monument:</label>
 
       <select id="monument-select">
+        <option value="" selected disabled hidden>--Select a monument--</option>
         <option value="gay-liberation">Gay Liberation Monument</option>
         <option value="marsha">Love Letter to Marsha P. Johnson</option>
         <option value="sims">J. Marion Sims Monument</option>
@@ -135,7 +134,7 @@
       </select>
 
 
-      <label for="phase-select">Choose a phase:</label>
+      <label for="phase-select">Phase:</label>
 
       <!-- List of monument life cycle phases -->
       <select id="phase-select">
@@ -156,13 +155,15 @@
       <button id="clear-all">Clear All</button>
     </div>
 
+    <p class="explorer-or">OR</p>
+
     <h2 class="explorer-title">
-  Explore the Connections Between Monuments
-</h2>
+      Explore the Connections Between Monuments
+    </h2>
 
     <!-- Category comparison dropdown menu -->
     <div class="category-controls">
-      <label for="category-select">Choose a category:</label>
+      <label for="category-select">Category:</label>
 
       <select id="category-select">
         <option value="">--Select a category--</option>
@@ -219,8 +220,10 @@
 
       <!-- Central monument photograph -->
       <div class="monument">
-        <img src="image/gay-liberation.jpeg" alt="Gay Liberation sculpture in Christopher Park">
+        <img src="image/question-statue.png" alt="A classical pedestal surrounded by ten colorful question mark cards">
       </div>
+
+
 
       <!-- JavaScript adds the selected phase cards here -->
       <div id="phase-cards"></div>
@@ -272,21 +275,176 @@
 
     </section>
 
+
+    <hr class="section-divider">
+
+    <section class="methodologies-section">
+
+      <h2>Methodologies</h2>
+      <p>
+        I began my research by creating a life cycle chart to guide my thoughts on the different phases a monument can
+        go through.
+        I used Theodore Roosevelt’s monument as my starting point because of its controversial history and how political
+        decisions can influence whether a monument comes to be, remains in a public space, or is removed.
+        After establishing my life cycle, I used the Hyperallergic article “Over 120 Prominent Artists and Scholars Call
+        on NYC to Take Down Racist Monuments” to discover other monuments that could fit within this framework.
+        This led me to the J. Marion Sims monument, which had undergone many of the phases I identified.
+        However, I did not want my research to focus solely on controversial historical figures, but also on the
+        differing opinions surrounding public memorialization.
+        Monuments such as <em>A Love Letter to Marsha</em> and the <em>Gay Liberation Monument</em> allowed me to
+        explore different circumstances of creation, representation, and public reception.
+        As my research developed, <strong>I selected nine monuments and organized them into five comparative categories,
+          using
+          scholarly articles, institutional records, and news publications to examine their individual histories and the
+          politics of memory.</strong>
+      </p>
+
+      <p>
+        To translate my research into a digital experience, I developed an interactive website from scratch using Visual
+        Studio Code, incorporating HTML, CSS, and JavaScript.
+        I wanted to move away from text-heavy, linear websites, so I used HTML to establish the website’s structure, CSS
+        to develop its visual identity, and JavaScript to create interactive phase cards, dropdown menus, and monument
+        comparisons.
+        The phase cards were vital to the website’s design and user engagement, as they allowed me to break down
+        extensive historical research into smaller, more digestible sections without overwhelming the user with
+        information.
+        I also incorporated SVG elements to create arrows that visually connect each monument to its selected life cycle
+        phases, resembling a mind map.
+        Allowing users to select and display multiple phases simultaneously encourages active exploration and reinforces
+        the idea that a monument’s life cycle is not necessarily linear.
+        Throughout the development process, I explored coding tutorials, experimented with different layouts, and used
+        HTML and CSS validation tools to identify coding errors.
+        My intention was to create an interactive learning resource that brings together historical research, visual
+        storytelling, and digital technology, allowing users to establish their own connections and interpretations
+        while also providing them with the option to explore my personal reasoning behind the monument comparisons.
+      </p>
+
+      <h3>Digital Humanities References</h3>
+
+      <ul class="methodologies-references">
+
+        <li>
+          <a href="https://hyperallergic.com/over-120-prominent-artists-and-scholars-call-on-nyc-to-take-down-racist-monuments/"
+            target="_blank" rel="noopener noreferrer">
+            Sutton, B. (2017, December 1).
+            Over 120 prominent artists and scholars call on NYC to take down racist monuments.
+            <em>Hyperallergic.</em>
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.youtube.com/watch?v=5fb2aPlgoys" target="_blank" rel="noopener noreferrer">
+            freeCodeCamp.org. (2022, July 7).
+            <em>JavaScript DOM manipulation – Full course for beginners</em> [Video]. YouTube.
+          </a>
+        </li>
+
+        <li>
+          <a href="https://www.youtube.com/watch?v=EerdGm-ehJQ" target="_blank" rel="noopener noreferrer">
+            SuperSimpleDev. (2024, May 9).
+            <em>JavaScript tutorial full course – Beginner to pro</em> [Video]. YouTube.
+          </a>
+
+          <br><strong>Relevant chapters and their application to the project:</strong>
+
+          <ul>
+
+            <li>
+              <a href="https://www.youtube.com/watch?v=EerdGm-ehJQ&amp;t=6666s" target="_blank">
+                1:51:06 – Variables
+              </a>: Storing information.
+            </li>
+
+            <li>
+              <a href="https://www.youtube.com/watch?v=EerdGm-ehJQ&amp;t=9175s" target="_blank">
+                2:32:55 – If-statements
+              </a>: Determining what information appears.
+            </li>
+
+            <li>
+              <a href="https://www.youtube.com/watch?v=EerdGm-ehJQ&amp;t=12852s" target="_blank">
+                3:34:12 – Functions
+              </a>: Running interactive features.
+            </li>
+
+            <li>
+              <a href="https://www.youtube.com/watch?v=EerdGm-ehJQ&amp;t=15345s" target="_blank">
+                4:15:45 – Objects
+              </a>: Organizing monument research.
+            </li>
+
+            <li>
+              <a href="https://www.youtube.com/watch?v=EerdGm-ehJQ&amp;t=19546s" target="_blank">
+                5:25:46 – Document Object Model (DOM)
+              </a>: Dynamically updating website content and phase cards.
+            </li>
+
+            <li>
+              <a href="https://www.youtube.com/watch?v=EerdGm-ehJQ&amp;t=23931s" target="_blank">
+                6:38:51 – HTML, CSS, and JavaScript Together
+              </a>: Understanding how the three coding files communicate.
+            </li>
+
+            <li>
+              <a href="https://www.youtube.com/watch?v=EerdGm-ehJQ&amp;t=27748s" target="_blank">
+                7:42:28 – Arrays and Loops
+              </a>: Displaying multiple phase cards and monument references.
+            </li>
+
+          </ul>
+
+        </li>
+
+        <li>
+          <a href="https://www.youtube.com/watch?v=YEmdHbQBCSQ" target="_blank" rel="noopener noreferrer">
+            Additional web development tutorial [Video]. YouTube.
+          </a>
+        </li>
+
+        <li>
+          <a href="https://validator.w3.org/nu/" target="_blank" rel="noopener noreferrer">
+            World Wide Web Consortium. (n.d.).
+            <em>Nu HTML Checker.</em>
+          </a>
+          <br>
+          Used to validate my HTML code, identify coding errors, and ensure
+          that the website's structure follows HTML standards.
+        </li>
+
+        <li>
+          <a href="https://jigsaw.w3.org/css-validator/" target="_blank">
+            World Wide Web Consortium. (n.d.).
+            <em>W3C CSS Validation Service.</em>
+          </a>
+          <br>
+          Used to validate my CSS code, identify styling and syntax errors,
+          and ensure that the website's design follows CSS standards.
+        </li>
+
+      </ul>
+
+      <!-- W3C Valid CSS Badge -->
+      <p>
+        <a href="https://jigsaw.w3.org/css-validator/check/referer">
+          <img style="border:0;width:88px;height:31px" src="https://jigsaw.w3.org/css-validator/images/vcss"
+            alt="Valid CSS!">
+        </a>
+      </p>
+
+    </section>
+
     <hr class="section-divider">
 
     <!-- Sources used to research the monuments -->
     <section class="sources-section">
 
+
       <h2>Sources & References</h2>
 
-      <p>
-        The following sources were used to research the histories,
-        public responses, and changing meanings of the monuments
-        featured in this project.
-      </p>
+
 
       <!-- Displays the name of the selected monument -->
-      <h3 id="sources-monument-title"></h3>
+      <h3 id="sources-monument-title">Gay Liberation Monument</h3>
 
       <!-- Displays the sources for that monument -->
       <ul class="sources-list" id="sources-list"></ul>
