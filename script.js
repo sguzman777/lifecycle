@@ -333,8 +333,8 @@ const monuments = {
     phases: phases
   },
 
-  Roosevelt: {
-    image: "image/Roosevelt.jpeg",
+  roosevelt: {
+    image: "image/roosevelt.jpeg",
     phases: [
 
       // teddy rosevelt Monument
@@ -1084,7 +1084,7 @@ const monuments = {
         However, its reception changed considerably as colonial relations with Britain deteriorated.`
       ],
       [
-         "contested",
+        "contested",
         "Contested",
         `Who contested the monument?
 
@@ -1628,95 +1628,228 @@ const monuments = {
 const monumentSources = {
   "gay-liberation": [
     {
-      title: "Gay Liberation Monument — Source 1",
-      url: "PASTE-GAY-LIBERATION-SOURCE-URL-HERE"
+      title: "Gale Literature Resource Center. [Article related to the Gay Liberation Monument].",
+      url: "https://go.gale.com/ps/anonymous?id=GALE%7CA568973392&sid=googleScholar&v=2.1&it=r&linkaccess=abs&issn=15321118&p=LitRC&sw=w"
     },
     {
-      title: "Gay Liberation Monument — Source 2",
-      url: "PASTE-GAY-LIBERATION-SOURCE-URL-HERE"
+      title: "Christopher Park Alliance. (n.d.). Art & monuments.",
+      url: "https://www.christopherpark.org/art-monuments/"
+    },
+    {
+      title: "Gay Liberation Monument. (n.d.). In Wikipedia. Retrieved December 9, 2026.",
+      url: "https://en.wikipedia.org/wiki/Gay_Liberation_Monument"
+    },
+    {
+      title: "New York City Department of Parks & Recreation. (n.d.). Gay liberation.",
+      url: "https://www.nycgovparks.org/parks/christopher-park/monuments/575"
+    },
+    {
+      title: "New York University. (n.d.). Gay Liberation Monument.",
+      url: "https://www.nyu.edu/life/arts-culture-and-entertainment/galleries/galleries-and-sites/Gay-Liberation-Monument.html"
+    },
+    {
+      title: "[Article with unverified title and author]. (n.d.). The Gay & Lesbian Review.",
+      url: "https://glreview.org/article/article-526/"
     }
   ],
 
   sims: [
     {
-      title: "J. Marion Sims Monument — Source 1",
-      url: "PASTE-SIMS-SOURCE-URL-HERE"
+      title: "CBS News. (2018, April 17). Statue of J. Marion Sims being removed from NYC's Central Park.",
+      url: "https://www.cbsnews.com/news/j-marion-sims-statue-being-removed-from-nycs-central-park/"
     },
     {
-      title: "J. Marion Sims Monument — Source 2",
-      url: "PASTE-SIMS-SOURCE-URL-HERE"
+      title: "Lewis, D. (2018, April 16). Controversial Central Park statue will be moved. WNYC.",
+      url: "https://wnyc.org/story/controversial-central-park-statue-will-be-moved"
+    },
+    {
+      title: "Miller, T. (2017, August 24). The Dr. J. Marion Sims statue – Central Park at 103rd Street. Daytonian in Manhattan.",
+      url: "https://daytoninmanhattan.blogspot.com/2017/08/the-dr-j-marion-sims-statue-central.html"
+    },
+    {
+      title: "Sayej, N. (2018, April 21). J Marion Sims: Controversial statue taken down but debate still rages. The Guardian.",
+      url: "https://www.theguardian.com/artanddesign/2018/apr/21/j-marion-sims-statue-removed-new-york-city-black-women"
+    },
+    {
+      title: "Sculpture by Vinnie Bagwell to replace controversial public monument in New York’s Central Park. (n.d.). Artforum.",
+      url: "https://www.artforum.com/news/sculpture-by-vinnie-bagwell-to-replace-controversial-public-monument-in-new-yorks-central-park-244972/"
     }
   ],
 
   roosevelt: [
     {
-      title: "Theodore Roosevelt Monument — Source 1",
-      url: "PASTE-ROOSEVELT-SOURCE-URL-HERE"
+      title: "American Museum of Natural History. (n.d.-a). Addressing the statue.",
+      url: "https://www.amnh.org/exhibitions/addressing-the-statue"
     },
     {
-      title: "Theodore Roosevelt Monument — Source 2",
-      url: "PASTE-ROOSEVELT-SOURCE-URL-HERE"
+      title: "American Museum of Natural History. (n.d.-b). What did the artists and planners intend?",
+      url: "https://www.amnh.org/exhibitions/addressing-the-statue/artist-intent"
+    },
+    {
+      title: "American Museum of Natural History Research Library. (n.d.). [Corporate entity archival record].",
+      url: "https://data.library.amnh.org/archives/agents/corporate_entities/138"
+    },
+    {
+      title: "Associated Press. (2020, June 23). Teddy Roosevelt statue to be removed from famed natural history museum in New York. CBS News.",
+      url: "https://www.cbsnews.com/news/teddy-roosevelt-statue-new-york-natural-history-museum-removal/"
+    },
+    {
+      title: "Equestrian statue of Theodore Roosevelt (New York City). (2026, November 23). In Wikipedia.",
+      url: "https://en.wikipedia.org/w/index.php?title=Equestrian_Statue_of_Theodore_Roosevelt_(New_York_City)&oldid=1387393851"
+    },
+    {
+      title: "Gershon, L. (2021, November 23). Controversial Teddy Roosevelt statue will be moved from NYC to North Dakota. Smithsonian Magazine.",
+      url: "https://www.smithsonianmag.com/smart-news/controversial-nyc-roosevelt-statue-moving-to-north-dakota-180979111/"
+    },
+    {
+      title: "West, M. I. (2022, February 16). The other Theodore Roosevelt statue at the American Museum of Natural History: A more fitting tribute to the conservation president. Gotham Gazette.",
+      url: "https://www.gothamgazette.com/130-opinion/11084-other-theodore-roosevelt-statue-american-museum-natural-history/"
     }
   ],
 
   columbus: [
     {
-      title: "Christopher Columbus Monument — Source 1",
-      url: "PASTE-COLUMBUS-SOURCE-URL-HERE"
+      title: "New York City Department of Parks & Recreation. (n.d.). Christopher Columbus.",
+      url: "https://www.nycgovparks.org/parks/central-park/monuments/299"
     },
     {
-      title: "Christopher Columbus Monument — Source 2",
-      url: "PASTE-COLUMBUS-SOURCE-URL-HERE"
+      title: "Central Park Conservancy. (n.d.). Columbus Circle monument.",
+      url: "https://www.centralparknyc.org/locations/columbus-circle-monument"
+    },
+    {
+      title: "Columbus monument, Columbus Circle, NYC. (n.d.). Clio.",
+      url: "https://theclio.com/entry/100336"
+    },
+    {
+      title: "National Italian American Foundation. (2018, January 12). The National Italian American Foundation celebrates the preservation of the Columbus Circle statue [Press release].",
+      url: "https://www.niaf.org/niaf_event/national-italian-american-foundation-celebrates-preservation-columbus-circle-statue/"
+    },
+    {
+      title: "[News article concerning the Christopher Columbus and J. Marion Sims statues]. (n.d.). NBC New York.",
+      url: "https://www.nbcnewyork.com/news/local/christopher-columbus-statue-controversial-marion-sims/468932/"
     }
   ],
+
   marsha: [
     {
-      title: "Love Letter to Marsha P. Johnson — Source 1",
-      url: "PASTE-MARSHA-SOURCE-URL-HERE"
+      title: "Andrew, S. (2021, August 28). A bust of Marsha P. Johnson went up near the Stonewall Inn as a tribute to the transgender activist. CNN.",
+      url: "https://www.cnn.com/2021/08/28/us/marsha-p-johnson-bust-new-york-trnd"
     },
     {
-      title: "Love Letter to Marsha P. Johnson — Source 2",
-      url: "PASTE-MARSHA-SOURCE-URL-HERE"
+      title: "Lesbian, Gay, Bisexual & Transgender Community Center. (n.d.). A love letter to Marsha.",
+      url: "https://gaycenter.org/spaces/a-love-letter-to-marsha/"
+    },
+    {
+      title: "McDermott, J., & Outreach Staff. (2022, August 9). Remembering transgender icon Marsha P. Johnson, a saint of welcome. Outreach.",
+      url: "https://outreach.faith/2022/08/remembering-transgender-icon-marsha-p-johnson-a-saint-of-welcome/"
+    },
+    {
+      title: "Weaver, S. (2021, August 25). The first transgender statue in an NYC park has been erected. Time Out New York.",
+      url: "https://www.timeout.com/newyork/news/the-first-transgender-statue-in-an-nyc-park-has-been-erected-082521"
+    },
+    {
+      title: "Erlick, E. (n.d.). A love letter to Marsha.",
+      url: "https://elierlick.com/marsha/"
     }
   ],
+
   "aids-memorial": [
     {
-      title: "New York City AIDS Memorial — Source 1",
-      url: "PASTE-AIDS-MEMORIAL-SOURCE-URL-HERE"
+      title: "New York City AIDS Memorial. (n.d.). New York City AIDS Memorial.",
+      url: "https://www.nycaidsmemorial.org"
     },
     {
-      title: "New York City AIDS Memorial — Source 2",
-      url: "PASTE-AIDS-MEMORIAL-SOURCE-URL-HERE"
+      title: "New York City Department of Parks & Recreation. (n.d.). NYC AIDS Memorial Park at St. Vincent’s Triangle.",
+      url: "https://www.nycgovparks.org/parks/nyc-aids-memorial-park-at-st-vincent-s-triangle"
+    },
+    {
+      title: "New York City AIDS Memorial. (n.d.). In Wikipedia. Retrieved December 11, 2026.",
+      url: "https://en.wikipedia.org/wiki/New_York_City_AIDS_Memorial"
+    },
+    {
+      title: "New York City Tourism + Conventions. (n.d.). New York City AIDS Memorial.",
+      url: "https://www.nyctourism.com/attractions-tours/new-york-city-aids-memorial/"
+    },
+    {
+      title: "Moore, J. R. (2015, December). Full disclosure: Speaking personally at the New York City AIDS Memorial. The Avery Review, (12).",
+      url: "https://averyreview.com/issues/12/full-disclosure"
+    },
+    {
+      title: "Wolters, J. (2020). AIDS memorials from obituaries to artworks – A photo essay. Science Museum Group Journal, (14).",
+      url: "https://doi.org/10.15180/201403"
     }
   ],
+
   "king-george": [
     {
-      title: "Equestrian Statue of King George III — Source 1",
-      url: "PASTE-KING-GEORGE-SOURCE-URL-HERE"
+      title: "The Bowery Boys. (2026, June). Tearing down King George: The monumental summer of 1776.",
+      url: "https://www.boweryboyshistory.com/2026/06/tearing-down-king-george-the-monumental-summer-of-1776.html"
     },
     {
-      title: "Equestrian Statue of King George III — Source 2",
-      url: "PASTE-KING-GEORGE-SOURCE-URL-HERE"
+      title: "ABC7 Chicago. (n.d.). [Video relating to the King George III monument].",
+      url: "https://abc7chicago.com/videoClip/18960153/"
+    },
+    {
+      title: "Connecticut Society of the Sons of the American Revolution. (n.d.). King George’s head.",
+      url: "https://www.sarconnecticut.org/king-georges-head/"
+    },
+    {
+      title: "Fraunces Tavern Museum. (n.d.). Tearing down King George statue.",
+      url: "https://www.frauncestavernmuseum.org/king-george"
+    },
+    {
+      title: "New York Historical. (n.d.). A horse’s tail: How New York Historical got a legendary piece of the King George III statue [Provisional title].",
+      url: "https://www.nyhistory.org/blogs/horses-tail-new-york-historical-got-legendary-piece-king-george-iii-statue"
+    },
+    {
+      title: "Oertel, J. A. S. (ca. 1852). Pulling down the statue of King George III, N.Y.C. [Painting]. New-York Historical Society.",
+      url: "https://ca.wikipedia.org/wiki/Fitxer:Johannes_Adam_Simon_Oertel_Pulling_Down_the_Statue_of_King_George_III,_N.Y.C._ca._1859.jpg"
     }
   ],
+
   "shorakkopoch": [
     {
-      title: "Shorakkopoch Rock — Source 1",
-      url: "PASTE-SHORAKKOPOCH-SOURCE-URL-HERE"
+      title: "Visiting a Museum. (2017, July 12). Shorakkopoch Rock, Inwood Hill Park, New York, NY.",
+      url: "https://visitingamuseum.com/2017/07/12/shorakkopoch-rock-inwood-hill-park-new-york-ny/"
     },
     {
-      title: "Shorakkopoch Rock — Source 2",
-      url: "PASTE-SHORAKKOPOCH-SOURCE-URL-HERE"
+      title: "Douglas, P. A. (2009, April). The native place of Manhattan: Where did the Manhattan “purchase” take place? New Netherland Institute.",
+      url: "https://newnetherlandinstitute.org/content/the-native-place-of-manhattan-where-did-the-manhattan-purchase-take-place/"
+    },
+    {
+      title: "Landers, S. (n.d.). Shorakkopoch Rock. About Place Journal.",
+      url: "https://aboutplacejournal.org/article/shorakkopoch-rock/"
+    },
+    {
+      title: "New York City Department of Parks & Recreation. (n.d.). Inwood Hill Park: Monuments.",
+      url: "https://www.nycgovparks.org/parks/inwood-hill-park/monuments"
     }
   ],
+
   "floyd": [
     {
-      title: "The Bust of George Floyd — Source 1",
-      url: "PASTE-FLOYD-SOURCE-URL-HERE"
+      title: "Associated Press. (2021, October 3). George Floyd memorial statue in New York City defaced again.",
+      url: "https://apnews.com/article/death-of-george-floyd-new-york-new-york-city-brooklyn-vandalism-0f7bbc312feb88c26b4a2bb099a98fee"
     },
     {
-      title: "The Bust of George Floyd — Source 2",
-      url: "PASTE-FLOYD-SOURCE-URL-HERE"
+      title: "Bust of George Floyd. (n.d.). In Wikipedia. Retrieved December 10, 2026.",
+      url: "https://en.wikipedia.org/wiki/Bust_of_George_Floyd"
+    },
+    {
+      title: "FOX 5 NY Staff. (2021, October 4). George Floyd statue vandalized in Union Square. FOX 5 New York.",
+      url: "https://www.fox5ny.com/news/newly-unveiled-george-floyd-statue-vandalized-in-union-square"
+    },
+    {
+      title: "George Floyd 6-foot statue unveiled in Brooklyn. (2021, June 19). ABC7 New York.",
+      url: "https://abc7ny.com/post/george-floyd-statue-juneteenth-black-lives-matter/10809446/"
+    },
+    {
+      title: "[News article about the relocation of the George Floyd statue]. (2021, July 23). CNN.",
+      url: "https://www.cnn.com/2021/07/23/us/nyc-george-floyd-statue-move"
+    },
+    {
+      title: "[News article about an arrest following the vandalism of the George Floyd statue]. (2021, October 28). NPR.",
+      url: "https://www.npr.org/2021/10/28/1050030939/george-floyd-statue-vandalism-actor-arrested-new-york"
     }
   ]
 };
@@ -1737,6 +1870,14 @@ const sourcesMonumentTitle = document.getElementById("sources-monument-title");
 /* Displays sources for the selected monument */
 function updateSources() {
   const selected = monumentSelect.value;
+
+  if (!selected) {
+    sourcesMonumentTitle.textContent =
+      "Select a monument to explore its references.";
+    sourcesList.innerHTML = "";
+    return;
+  }
+
 
   // Shows the monument name
   sourcesMonumentTitle.textContent =
@@ -1770,7 +1911,7 @@ const svgNS = "http://www.w3.org/2000/svg";
 /* Updates the diagram when phases are selected */
 function renderDiagram() {
 
-   // Prevents arrow calculations while the diagram is hidden
+  // Prevents arrow calculations while the diagram is hidden
   if (document.querySelector(".diagram").hidden) return;
 
 
@@ -1781,11 +1922,15 @@ function renderDiagram() {
     .forEach(arrow => arrow.remove());
 
   // Finds the selected phases for the current monument
-  const currentMonument = monuments[monumentSelect.value];
+ // Finds the selected phases for the current monument
+const currentMonument = monuments[monumentSelect.value];
 
-  const selectedPhases = currentMonument.phases.filter(phase =>
-    visible.has(phase[0])
-  );
+// Prevents errors when no monument has been selected
+if (!currentMonument) return;
+
+const selectedPhases = currentMonument.phases.filter(phase =>
+  visible.has(phase[0])
+);
 
   const total = selectedPhases.length;
 
@@ -2003,6 +2148,10 @@ function updatePhaseCheckmarks() {
 
 /* Displays the selected phase */
 function showSelectedPhase() {
+    if (!monumentSelect.value) {
+    phaseSelect.value = "";
+    return;
+  }
   const selectedPhase = phaseSelect.value.trim().toLowerCase();
 
   if (selectedPhase !== "") {
@@ -2017,21 +2166,21 @@ function showSelectedPhase() {
 phaseSelect.addEventListener("change", showSelectedPhase);
 
 
-/* Removes all selected phases when Clear All is clicked */
-clearButton.addEventListener("click", () => {
-  visible.clear();
-  phaseSelect.value = "";
-  renderDiagram();
-  updatePhaseCheckmarks();
-});
-
 /* Changes the monument and clears previous phase cards */
 function changeMonument() {
   const selectedMonument = monuments[monumentSelect.value];
 
 
   // Changes the monument photograph
-  monumentImage.src = selectedMonument.image;
+  monumentImage.src = selectedMonument
+    ? selectedMonument.image
+    : "image/question-statue.png";
+
+  monumentImage.alt = selectedMonument
+    ? monumentSelect.options[monumentSelect.selectedIndex].text
+    : "A stone question mark resting on a classical pedestal";
+
+phaseSelect.disabled = false;
 
   // Clears the previous monument's phases
   visible.clear();
@@ -2076,7 +2225,13 @@ const comparisonCategories = {
 
     color: "#EFB1C5",
 
-    description: `REASONING PARAGRAPH HERE.`
+    description: `I chose to compare these two monuments because, although they both symbolize LGBTQ+ liberation and commemorate the history of a community, the circumstances of their creation and public reception are very different.
+
+George Segal’s Gay Liberation Monument was officially commissioned to commemorate the Stonewall uprising, using white-painted figures in everyday poses to normalize same-sex relationships and express affection, intimacy, and humanity. Although the white figures were characteristic of Segal’s artistic style, some members of the LGBTQ+ community felt that the monument failed to accurately represent the racial and gender diversity of those who contributed to the movement.
+
+In contrast, A Love Letter to Marsha, created by sculptor Jesse Pallotta alongside transgender activists, was a guerrilla monument that emerged from the community’s frustration with the city’s delayed plans to memorialize Marsha P. Johnson and Sylvia Rivera. The decision to place the bust only a few feet away from the Gay Liberation Monument was intentional, acknowledging the individuals and identities that many felt were overlooked in the original monument.
+
+What I find particularly interesting is the contradiction between an officially approved monument that faced criticism from the community it intended to represent and an unauthorized monument that received an outpouring of community support and eventually received a permit. This comparison questions whether the significance of a monument comes from its official recognition or from the appreciation and sense of representation it provides to a community.`
   },
 
   // 2. Removed vs. Reinterpreted
@@ -2092,7 +2247,13 @@ const comparisonCategories = {
 
     color: "#D4C2EB",
 
-    description: `REASONING PARAGRAPH HERE.`
+    description: `I chose to compare these two monuments because both men were celebrated for their historical contributions, yet their achievements were tainted by the decisions and actions they made to attain such recognition. While J. Marion Sims contributed to the advancement of modern gynecology through unethical experiments on enslaved Black women, Christopher Columbus’s voyages contributed to European colonization and the exploitation and suffering of Indigenous communities.
+
+As their histories have been reconsidered, many have questioned whether these men deserve the honor and grandeur that their monuments provide. What I find contradictory is that both monuments faced public opposition, yet Sims’s monument was removed from Central Park in 2018, while Columbus’s monument was granted the opportunity to remain through the proposed reinterpretation of its historical significance.
+
+Although I understand that some Italian Americans view Columbus as a symbol of their cultural heritage and identity, I question why celebrating one's culture should come at the expense of acknowledging the suffering of another. To me, reinterpreting a monument should not mean selectively remembering history to accommodate certain beliefs, especially when doing so allows a controversial figure to remain celebrated.
+
+Just as collective activism influenced the removal of Sims’s monument and brought greater recognition to Indigenous Peoples’ Day, I hope to see that same collective effort lead to the removal of Columbus’s monument from its pedestal. I believe monuments should honor individuals whose achievements are worthy of remembrance rather than continue to glorify those whose legacies came at the expense of others.`
   },
 
   // 3. Celebrated vs. Controversial
@@ -2108,7 +2269,13 @@ const comparisonCategories = {
 
     color: "#F8CBA4",
 
-    description: `REASONING PARAGRAPH HERE.`
+    description: `I chose to compare these two monuments because both occupy prominent public spaces in high-traffic areas, making their presence and the messages they convey visible to everyone who passes. The New York City AIDS Memorial gains its significance from the devastating history it represents, symbolizing hope, resilience, and remembrance for those whose lives were lost too soon and those who survived the crisis. Its presence allows a community to collectively remember not only the lives lost but also the struggles against discrimination, social stigma, and inequalities in healthcare that shaped their experiences.
+
+In contrast, Theodore Roosevelt’s monument was placed in front of the American Museum of Natural History to honor his contributions to conservation and his appreciation for science and exploration; however, the physical representation of Roosevelt elevated on horseback alongside a Black man and a Native American man on foot became a controversial reminder of racial hierarchies rather than a celebration of his accomplishments. What I find particularly interesting is how the artistic choices behind these monuments influenced their public reception, with the AIDS Memorial using an abstract architectural form to represent collective remembrance, while Roosevelt’s figurative representation eventually contributed to the monument’s removal.
+
+Roosevelt’s monument could also fall within my Removed vs. Reinterpreted category, as the controversial statue was removed in 2022, while a different sculpture of Roosevelt remains inside the museum, depicting him seated on a bench where visitors can sit beside him at eye level. To me, this alternative representation creates a more approachable and humanizing image of Roosevelt, removing the physical hierarchy of the original monument and potentially symbolizing a sense of equality between the historical figure and the viewer.
+
+This comparison made me question how much of a monument’s acceptance depends not only on what it intends to represent but also on how that history is visually communicated to the public, as its physical representation can shape viewers’ perceptions, evoke different emotional responses, and influence how they choose to remember the history it embodies.`
   },
 
   // 4. Destroyed vs. Still Present
@@ -2124,7 +2291,13 @@ const comparisonCategories = {
 
     color: "#D1D9B7",
 
-    description: `REASONING PARAGRAPH HERE.`
+    description: `I chose the King George III Monument because, throughout my research, I encountered several monuments that had been removed but very few that had been physically destroyed, making this monument particularly significant to my life cycle theory. The act of people coming together in 1776 to pull down a monument that was originally intended to honor a king whose authority they no longer accepted became a powerful symbol of rebellion and American independence.
+
+Although most of the monument was destroyed, its history continues to live through surviving fragments, artistic representations, and museum exhibitions, almost as if the history of the monument itself has become a monument. What I find particularly interesting is how its destruction transformed its intended meaning from celebrating a king to commemorating his downfall and the resistance of the people.
+
+In contrast, I chose Shorakkopoch Rock because it remains in its original location in Inwood Hill Park despite the controversy surrounding its plaque, which commemorates the alleged purchase of Manhattan from Indigenous people in 1626. The historical accuracy of the plaque has been questioned, not only because the exact location of the transaction remains uncertain but also because the narrative of a purchase can oversimplify the history of Indigenous dispossession and Dutch colonization. Unlike King George’s grand equestrian statue, the rock’s modest physical appearance may allow it to blend into its surroundings, making its controversial historical narrative less noticeable to those who pass it.
+
+This comparison made me question how a monument that has been physically destroyed can remain so significant in public memory, while a monument that is still present can continue to communicate a disputed historical narrative, demonstrating that physical permanence does not necessarily determine what society chooses to remember or question.`
   },
 
   // 5. Remembered vs. Forgotten
@@ -2139,7 +2312,13 @@ const comparisonCategories = {
 
     color: "#B5CDF1",
 
-    description: `REASONING PARAGRAPH HERE.`
+    description: `I chose to place the George Floyd Bust within both categories because I believe there is a difference between remembering a person and remembering what that person has come to represent. During a time when the COVID-19 pandemic had already overwhelmed the nation, the recording of George Floyd’s murder sparked nationwide outrage, protests, and conversations surrounding the long history of racial injustice and police brutality against Black Americans.
+
+Unveiled on Juneteenth in Brooklyn in 2021, the monument was intended to commemorate Floyd not necessarily for the person he was before his death, but for the larger movement against racial injustice that his death inspired. However, the differing opinions surrounding Floyd’s personal history can overshadow the very message the monument was intended to communicate, shifting attention away from the circumstances of his death and the systemic issues it brought to light.
+
+The repeated vandalism of the bust, both in Brooklyn and after its relocation to Union Square, demonstrates how contested its symbolism became, while efforts to restore it reflect the community’s determination to preserve its message. What I find particularly interesting is how a monument created to encourage remembrance can also become vulnerable to selective memory, where people remember certain aspects of a person's history while disregarding the larger significance of their memorialization.
+
+I placed this monument within the Forgotten category not because George Floyd has necessarily been forgotten, but because I question whether the collective outrage and awareness that initially surrounded his death will continue to hold the same significance over time. To me, this comparison demonstrates that remembering a name or a historical event does not necessarily mean society continues to acknowledge the injustices that made it worthy of remembrance in the first place.`
   }
 
 };
@@ -2397,3 +2576,21 @@ clearButton.addEventListener(
   "click",
   returnToMonument
 );
+
+// Resets the entire interactive explorer
+clearButton.addEventListener("click", () => {
+
+  // Resets the monument dropdown
+  monumentSelect.value = "";
+
+  // Resets the category dropdown
+  categorySelect.value = "";
+
+  // Hides the category comparison
+  comparisonSection.hidden = true;
+  originalDiagram.hidden = false;
+
+  // Restores the placeholder image and clears phases
+  changeMonument();
+
+});
