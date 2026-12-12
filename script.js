@@ -2231,7 +2231,7 @@ George Segal’s Gay Liberation Monument was officially commissioned to commemor
 
 In contrast, A Love Letter to Marsha, created by sculptor Jesse Pallotta alongside transgender activists, was a guerrilla monument that emerged from the community’s frustration with the city’s delayed plans to memorialize Marsha P. Johnson and Sylvia Rivera. The decision to place the bust only a few feet away from the Gay Liberation Monument was intentional, acknowledging the individuals and identities that many felt were overlooked in the original monument.
 
-What I find particularly interesting is the contradiction between an officially approved monument that faced criticism from the community it intended to represent and an unauthorized monument that received an outpouring of community support and eventually received a permit. This comparison questions whether the significance of a monument comes from its official recognition or from the appreciation and sense of representation it provides to a community.`
+The contradiction between an officially approved monument that faced criticism from the community it intended to represent and an unauthorized monument that received an outpouring of community support and eventually received a permit. This comparison questions whether the significance of a monument comes from its official recognition or from the appreciation and sense of representation it provides to a community.`
   },
 
   // 2. Removed vs. Reinterpreted
