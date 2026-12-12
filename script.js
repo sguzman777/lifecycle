@@ -2316,8 +2316,6 @@ This comparison made me question how a monument that has been physically destroy
 
 Unveiled on Juneteenth in Brooklyn in 2021, the monument was intended to commemorate Floyd not necessarily for the person he was before his death, but for the larger movement against racial injustice that his death inspired. However, the differing opinions surrounding Floyd’s personal history can overshadow the very message the monument was intended to communicate, shifting attention away from the circumstances of his death and the systemic issues it brought to light.
 
-The repeated vandalism of the bust, both in Brooklyn and after its relocation to Union Square, demonstrates how contested its symbolism became, while efforts to restore it reflect the community’s determination to preserve its message. What I find particularly interesting is how a monument created to encourage remembrance can also become vulnerable to selective memory, where people remember certain aspects of a person's history while disregarding the larger significance of their memorialization.
-
 I placed this monument within the Forgotten category not because George Floyd has necessarily been forgotten, but because I question whether the collective outrage and awareness that initially surrounded his death will continue to hold the same significance over time. To me, this comparison demonstrates that remembering a name or a historical event does not necessarily mean society continues to acknowledge the injustices that made it worthy of remembrance in the first place.`
   }
 
