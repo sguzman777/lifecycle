@@ -2251,8 +2251,6 @@ What I find particularly interesting is the contradiction between an officially 
 
 As their histories have been reconsidered, many have questioned whether these men deserve the honor and grandeur that their monuments provide. What I find contradictory is that both monuments faced public opposition, yet Sims’s monument was removed from Central Park in 2018, while Columbus’s monument was granted the opportunity to remain through the proposed reinterpretation of its historical significance.
 
-Although I understand that some Italian Americans view Columbus as a symbol of their cultural heritage and identity, I question why celebrating one's culture should come at the expense of acknowledging the suffering of another. To me, reinterpreting a monument should not mean selectively remembering history to accommodate certain beliefs, especially when doing so allows a controversial figure to remain celebrated.
-
 Just as collective activism influenced the removal of Sims’s monument and brought greater recognition to Indigenous Peoples’ Day, I hope to see that same collective effort lead to the removal of Columbus’s monument from its pedestal. I believe monuments should honor individuals whose achievements are worthy of remembrance rather than continue to glorify those whose legacies came at the expense of others.`
   },
 
